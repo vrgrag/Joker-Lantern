@@ -18,6 +18,7 @@ class SettingsRepository {
   static const _theme = 'settings.themeMode';
   static const _scale = 'settings.textScale';
   static const _motion = 'settings.reduceMotion';
+  static const _sound = 'settings.soundEnabled';
   static const _reminder = 'settings.reminderEnabled';
   static const _hour = 'settings.reminderHour';
   static const _minute = 'settings.reminderMinute';
@@ -33,6 +34,7 @@ class SettingsRepository {
         AppSettings.maxTextScale,
       ),
       reduceMotion: _prefs.getBool(_motion) ?? fallback.reduceMotion,
+      soundEnabled: _prefs.getBool(_sound) ?? fallback.soundEnabled,
       reminderEnabled: _prefs.getBool(_reminder) ?? fallback.reminderEnabled,
       reminderHour: _prefs.getInt(_hour) ?? fallback.reminderHour,
       reminderMinute: _prefs.getInt(_minute) ?? fallback.reminderMinute,
@@ -54,6 +56,7 @@ class SettingsRepository {
       _prefs.setString(_theme, settings.themeMode.name),
       _prefs.setDouble(_scale, settings.textScale),
       _prefs.setBool(_motion, settings.reduceMotion),
+      _prefs.setBool(_sound, settings.soundEnabled),
       _prefs.setBool(_reminder, settings.reminderEnabled),
       _prefs.setInt(_hour, settings.reminderHour),
       _prefs.setInt(_minute, settings.reminderMinute),
@@ -70,6 +73,7 @@ class SettingsRepository {
       _theme,
       _scale,
       _motion,
+      _sound,
       _reminder,
       _hour,
       _minute,

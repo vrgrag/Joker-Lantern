@@ -3,6 +3,7 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/app_assets.dart';
+import '../../../core/audio/sound_service.dart';
 import '../../../core/database/app_database.dart';
 import '../../../core/utils/image_decoding.dart';
 import '../../catalog/application/catalog_providers.dart';
@@ -70,6 +71,18 @@ List<BootStep> defaultBootSteps(Ref ref) => [
         await decodeImage(AssetImage(path));
         report((i + 1) / assets.length);
       }
+    },
+  ),
+  // Настраивает аудио-сессию и прогревает короткие звуки интерфейса, чтобы
+  // первый тап не платил за декодирование. Никогда не роняет запуск.
+  BootStep(
+    id: 'audio',
+    label: 'Preparing sounds',
+    weight: 1,
+    run: (report) async {
+      report(0.3);
+      await ref.read(soundServiceProvider).warmUp();
+      report(1);
     },
   ),
 ];

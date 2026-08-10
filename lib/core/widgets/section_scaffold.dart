@@ -18,6 +18,7 @@ class SectionScaffold extends StatelessWidget {
     required this.slivers,
     this.actions = const [],
     this.lightSource = const Alignment(0, -0.7),
+    this.lanternCluster = false,
   });
 
   final String title;
@@ -25,6 +26,9 @@ class SectionScaffold extends StatelessWidget {
   final List<Widget> slivers;
   final List<Widget> actions;
   final Alignment lightSource;
+
+  /// Passed straight through to [StageBackground].
+  final bool lanternCluster;
 
   @override
   Widget build(BuildContext context) {
@@ -35,6 +39,7 @@ class SectionScaffold extends StatelessWidget {
       extendBody: true,
       body: StageBackground(
         lightSource: lightSource,
+        lanternCluster: lanternCluster,
         child: SafeArea(
           bottom: false,
           child: CustomScrollView(

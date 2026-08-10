@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../core/audio/sound_service.dart';
 import '../core/theme/app_theme.dart';
 import '../features/settings/application/settings_providers.dart';
 import 'router.dart';
@@ -11,6 +12,10 @@ class JokerLanternApp extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final settings = ref.watch(settingsProvider);
+
+    // Keep the sound service in step with the preference. Reading it here means
+    // the flag is correct before the first tap on any screen.
+    ref.read(soundServiceProvider).enabled = settings.soundEnabled;
 
     return MaterialApp.router(
       title: 'Joker Lantern',

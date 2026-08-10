@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:share_plus/share_plus.dart';
 
+import '../../../core/audio/sound_service.dart';
 import '../../../core/notifications/reminder_service.dart';
 import '../../../core/theme/app_metrics.dart';
 import '../../../core/theme/app_typography.dart';
@@ -178,6 +179,21 @@ class _Appearance extends ConsumerWidget {
           title: Text('Reduce motion', style: context.texts.bodyMedium),
           subtitle: Text(
             'Turns off the drifting light and the card animations.',
+            style: context.texts.bodySmall!.copyWith(color: t.textFaint),
+          ),
+        ),
+        const Divider(height: 1),
+        SwitchListTile(
+          value: settings.soundEnabled,
+          onChanged: (value) async {
+            await controller.setSoundEnabled(value);
+            // Play the tap once when turning it on, so the choice is audible.
+            if (value) ref.read(soundServiceProvider).click();
+          },
+          contentPadding: EdgeInsets.zero,
+          title: Text('Sound effects', style: context.texts.bodyMedium),
+          subtitle: Text(
+            'A soft tap on buttons and a chime when a card is revealed.',
             style: context.texts.bodySmall!.copyWith(color: t.textFaint),
           ),
         ),

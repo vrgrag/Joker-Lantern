@@ -35,6 +35,7 @@ class ProfileScreen extends ConsumerWidget {
     return SectionScaffold(
       eyebrow: 'What you have collected',
       title: 'You',
+      lanternCluster: true,
       actions: [
         IconButton.filledTonal(
           onPressed: () => context.push(SettingsScreen.path),

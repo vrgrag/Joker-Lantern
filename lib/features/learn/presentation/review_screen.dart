@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../../core/audio/sound_service.dart';
 import '../../../core/theme/app_metrics.dart';
 import '../../../core/theme/app_typography.dart';
 import '../../../core/theme/lantern_theme.dart';
@@ -31,7 +32,13 @@ class _ReviewScreenState extends ConsumerState<ReviewScreen> {
 
   bool get _finished => _index >= _queue.length;
 
+  void _reveal() {
+    ref.read(soundServiceProvider).reveal();
+    setState(() => _revealed = true);
+  }
+
   Future<void> _grade(Grade grade) async {
+    ref.read(soundServiceProvider).click();
     final entry = _queue[_index];
     final next = Scheduler.review(entry.state, grade, DateTime.now());
     await ref.read(reviewControllerProvider).grade(entry, grade);
@@ -71,7 +78,7 @@ class _ReviewScreenState extends ConsumerState<ReviewScreen> {
                     position: _index + 1,
                     total: _queue.length,
                     revealed: _revealed,
-                    onReveal: () => setState(() => _revealed = true),
+                    onReveal: _reveal,
                     onGrade: _grade,
                   ),
           ),

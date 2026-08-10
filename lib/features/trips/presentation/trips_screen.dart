@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../../core/audio/sound_service.dart';
 import '../../../core/theme/app_metrics.dart';
 import '../../../core/theme/app_typography.dart';
 import '../../../core/theme/lantern_theme.dart';
@@ -23,9 +24,13 @@ class TripsScreen extends ConsumerWidget {
     return SectionScaffold(
       eyebrow: 'Plan and pack',
       title: 'Trips',
+      lanternCluster: true,
       actions: [
         IconButton.filledTonal(
-          onPressed: () => context.push(NewTripScreen.path),
+          onPressed: () {
+            ref.read(soundServiceProvider).click();
+            context.push(NewTripScreen.path);
+          },
           icon: const Icon(Icons.add_rounded),
           tooltip: 'Plan a new trip',
         ),
@@ -152,11 +157,11 @@ class _TripCard extends StatelessWidget {
   }
 }
 
-class _NoTrips extends StatelessWidget {
+class _NoTrips extends ConsumerWidget {
   const _NoTrips();
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
     final t = context.lantern;
 
     return Padding(
@@ -178,7 +183,10 @@ class _NoTrips extends StatelessWidget {
             SizedBox(
               width: double.infinity,
               child: FilledButton.icon(
-                onPressed: () => context.push(NewTripScreen.path),
+                onPressed: () {
+                  ref.read(soundServiceProvider).click();
+                  context.push(NewTripScreen.path);
+                },
                 icon: const Icon(Icons.add_rounded),
                 label: const Text('Plan a trip'),
               ),

@@ -26,6 +26,7 @@ class LearnScreen extends ConsumerWidget {
     return SectionScaffold(
       eyebrow: 'Remember what you read',
       title: 'Learn',
+      lanternCluster: true,
       slivers: [
         SliverPadding(
           padding: Insets.page,

@@ -10,6 +10,7 @@ class AppSettings {
     this.themeMode = ThemeMode.dark,
     this.textScale = 1,
     this.reduceMotion = false,
+    this.soundEnabled = true,
     this.reminderEnabled = false,
     this.reminderHour = 20,
     this.reminderMinute = 0,
@@ -24,6 +25,9 @@ class AppSettings {
   final double textScale;
 
   final bool reduceMotion;
+
+  /// Whether the soft interface sounds play. On by default, off in one tap.
+  final bool soundEnabled;
 
   final bool reminderEnabled;
   final int reminderHour;
@@ -45,6 +49,7 @@ class AppSettings {
     ThemeMode? themeMode,
     double? textScale,
     bool? reduceMotion,
+    bool? soundEnabled,
     bool? reminderEnabled,
     int? reminderHour,
     int? reminderMinute,
@@ -55,6 +60,7 @@ class AppSettings {
     themeMode: themeMode ?? this.themeMode,
     textScale: textScale ?? this.textScale,
     reduceMotion: reduceMotion ?? this.reduceMotion,
+    soundEnabled: soundEnabled ?? this.soundEnabled,
     reminderEnabled: reminderEnabled ?? this.reminderEnabled,
     reminderHour: reminderHour ?? this.reminderHour,
     reminderMinute: reminderMinute ?? this.reminderMinute,
@@ -68,6 +74,7 @@ class AppSettings {
       other.themeMode == themeMode &&
       other.textScale == textScale &&
       other.reduceMotion == reduceMotion &&
+      other.soundEnabled == soundEnabled &&
       other.reminderEnabled == reminderEnabled &&
       other.reminderHour == reminderHour &&
       other.reminderMinute == reminderMinute &&
@@ -79,6 +86,7 @@ class AppSettings {
     themeMode,
     textScale,
     reduceMotion,
+    soundEnabled,
     reminderEnabled,
     reminderHour,
     reminderMinute,

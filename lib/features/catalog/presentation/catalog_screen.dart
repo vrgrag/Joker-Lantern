@@ -27,6 +27,7 @@ class CatalogScreen extends ConsumerWidget {
     return SectionScaffold(
       eyebrow: 'Carnivals and festivals of light',
       title: 'Festivals',
+      lanternCluster: true,
       slivers: [
         SliverPadding(
           padding: Insets.page,

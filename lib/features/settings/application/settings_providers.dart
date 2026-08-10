@@ -44,6 +44,9 @@ class SettingsController extends Notifier<AppSettings> {
   Future<void> setReduceMotion(bool value) =>
       _update(state.copyWith(reduceMotion: value));
 
+  Future<void> setSoundEnabled(bool value) =>
+      _update(state.copyWith(soundEnabled: value));
+
   Future<void> setReminder({required bool enabled, TimeOfDay? at}) => _update(
     state.copyWith(
       reminderEnabled: enabled,
