@@ -1,0 +1,52 @@
+# Flutter / Dart generated
+.dart_tool/
+android/.kotlin/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+*.g.dart
+
+# Pub
+.pub-cache/
+.pub/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Android signing — никогда не коммитим ключи
+android/key.properties
+android/app/*.jks
+android/app/*.keystore
+android/*.keystore
+
+# iOS CocoaPods
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/app.flx
+ios/Flutter/app.zip
+ios/Flutter/flutter_assets/
+ios/Flutter/flutter_export_environment.sh
+ios/ServiceDefinitions.json
+ios/Runner/GeneratedPluginRegistrant.*
+
+# macOS
+macos/Flutter/GeneratedPluginRegistrant.swift
+macos/Flutter/Flutter-Debug.xcconfig
+macos/Flutter/Flutter-Release.xcconfig
+
+# Покрытие тестов
+coverage/
+
+# OS-специфичное
+.DS_Store
+Thumbs.db
+
+# Dart Generated files — сохраняем .g.dart в репо для удобства
+!lib/**/*.g.dart

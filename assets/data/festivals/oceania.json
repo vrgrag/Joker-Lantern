@@ -1,0 +1,140 @@
+[
+  {
+    "id": "matariki",
+    "name": "Matariki",
+    "city": "Wellington",
+    "country": "New Zealand",
+    "continent": "oceania",
+    "kind": "harvest",
+    "months": [6, 7],
+    "timing": "The rising of the Matariki star cluster before dawn in midwinter, in late June or July. The public holiday date is set by a panel of Māori astronomers.",
+    "durationDays": 7,
+    "crowd": "intimate",
+    "tagline": "A new year read in a star cluster, remembering the dead and setting the year's hopes",
+    "summary": "The reappearance of Matariki — the Pleiades — in the pre-dawn winter sky opens the Māori new year. It is a time to name those who died in the past year, to share food from the harvest, and to look at the individual stars for what they say about the season ahead.",
+    "history": "Matariki was central to the Māori calendar and was suppressed and largely forgotten under colonisation, surviving in some iwi and revived deliberately from the 1990s onward. In 2022 it became New Zealand's first public holiday recognising an indigenous observance — the only one in the country's calendar drawn from te ao Māori rather than the British year.",
+    "traditions": [
+      "Rising before dawn to view the cluster low in the north-eastern sky",
+      "Hautapu, a ceremonial food offering made as the stars rise, with steam carrying it to them",
+      "Naming aloud those who have died since the last Matariki",
+      "Reading the individual stars — Waitī, Waitā, Tupuānuku and others — for fresh water, sea, and crops",
+      "Sharing a meal drawn from the harvest, and setting intentions for the coming year"
+    ],
+    "dress": "Serious warm layers, a hat and gloves. Dawn viewings in the New Zealand midwinter mean standing outdoors in the cold and often the wet, well before sunrise. Waterproof shoes for wet grass on hilltops.",
+    "etiquette": [
+      { "advice": "If you attend a ceremony on a marae, follow the pōwhiri protocol you are given and wait to be welcomed on.", "warning": true },
+      { "advice": "Do not eat or drink during a hautapu ceremony. Food is being offered, not shared, at that moment.", "warning": true },
+      { "advice": "Do not sit on tables or surfaces used for food. Mixing the sacred and the everyday matters here.", "warning": true },
+      { "advice": "Learn to pronounce the star names properly. Te reo Māori is phonetically regular and the effort is genuinely appreciated.", "warning": false }
+    ],
+    "budget": {
+      "dailyLowUsd": 90,
+      "dailyHighUsd": 200,
+      "note": "Most Matariki events, including dawn ceremonies, public talks and light installations, are free. Winter is New Zealand's low season everywhere except the ski towns, so travel and accommodation are at their cheapest."
+    },
+    "bestTime": "The dawn ceremony on the public holiday morning, roughly an hour before sunrise. Wellington, Auckland and Christchurch all run week-long programmes of free events; check with the local iwi, whose observances differ meaningfully between regions.",
+    "language": "Te reo Māori",
+    "phrases": [
+      { "text": "Kia ora", "pronunciation": "kee-a OR-a", "meaning": "Hello / thanks / be well" },
+      { "text": "Mānawatia a Matariki", "pronunciation": "MAA-na-wa-tee-a a ma-ta-REE-kee", "meaning": "Celebrate Matariki" },
+      { "text": "Ngā mihi", "pronunciation": "ngaa MEE-hee", "meaning": "Thanks / greetings" },
+      { "text": "Tēnā koe", "pronunciation": "TEH-naa kweh", "meaning": "Formal greeting to one person" },
+      { "text": "Ko wai tō ingoa?", "pronunciation": "kaw wai taw ING-aw-a", "meaning": "What is your name?" },
+      { "text": "Whānau", "pronunciation": "FAA-naw", "meaning": "Family, extended family" },
+      { "text": "Kai", "pronunciation": "kigh", "meaning": "Food" },
+      { "text": "Haere rā", "pronunciation": "HIGH-reh raa", "meaning": "Goodbye (to someone leaving)" }
+    ]
+  },
+  {
+    "id": "goroka-show",
+    "name": "Goroka Show",
+    "city": "Goroka",
+    "country": "Papua New Guinea",
+    "continent": "oceania",
+    "kind": "music",
+    "months": [9],
+    "timing": "The weekend closest to Independence Day, 16 September, in the Eastern Highlands.",
+    "durationDays": 3,
+    "crowd": "busy",
+    "tagline": "More than a hundred highland groups, each performing what makes them themselves",
+    "summary": "A sing-sing on a scale that exists nowhere else: over a hundred tribal groups gather on a showground in the highlands, each in its own body paint, feathers and shell, and perform its own dance and chant side by side for three days.",
+    "history": "Australian patrol officers organised the first Goroka Show in 1957, partly to give highland groups who had recently been in conflict a way to meet without fighting. It worked, and the sing-sing became an institution. For many of the groups, the show is now the main occasion on which the full ceremonial dress is assembled and passed on to the next generation.",
+    "traditions": [
+      "Sing-sing groups performing simultaneously across the showground, each with its own drum rhythm",
+      "The Asaro Mudmen, in pale clay masks and grey body clay, from the nearby Asaro valley",
+      "Bird of paradise plumes, kina shell and cassowary feathers as marks of status and region",
+      "Body paint mixed from ochre, charcoal and clay, applied over hours before the performance",
+      "Huli wigmen from the Southern Highlands, in wigs of their own hair decorated with feathers"
+    ],
+    "dress": "Light, modest clothing, sun hat and strong sunscreen — Goroka sits at 1,600 metres where the sun is fierce and the nights are cool. Sturdy shoes for a muddy showground, and a rain jacket. Modest dress matters; Papua New Guinea is socially conservative.",
+    "etiquette": [
+      { "advice": "Ask before close-up photography and expect to give a small note. Performers put months into the dress and expect to share in the value of the images.", "warning": true },
+      { "advice": "Do not touch headdresses or shell ornaments. Many are inherited and irreplaceable.", "warning": true },
+      { "advice": "Arrange transport and accommodation through your hotel and do not walk around Goroka after dark. Security is a genuine consideration here.", "warning": true },
+      { "advice": "Do not bargain hard at the craft stalls. Margins are thin and the sums are small in your currency.", "warning": false }
+    ],
+    "budget": {
+      "dailyLowUsd": 130,
+      "dailyHighUsd": 320,
+      "note": "Show entry runs about 30 to 60 US dollars a day. Papua New Guinea is expensive: domestic flights to Goroka via Port Moresby, limited hotel stock that books out a year ahead, and organised tours are the norm rather than the exception."
+    },
+    "bestTime": "Saturday morning, when groups are freshly painted and the light is soft, before the heat and the crowd build. Walk the preparation areas early — the hours of painting and assembling are as remarkable as the performance and far less photographed.",
+    "language": "Tok Pisin",
+    "phrases": [
+      { "text": "Gutpela moning", "pronunciation": "GOOT-peh-la MO-ning", "meaning": "Good morning" },
+      { "text": "Yu orait?", "pronunciation": "yoo o-RIGHT", "meaning": "How are you?" },
+      { "text": "Tenkyu tru", "pronunciation": "TENK-yoo troo", "meaning": "Thank you very much" },
+      { "text": "Inap mi kisim piksa?", "pronunciation": "ee-NAP mee KIS-im PIK-sa", "meaning": "May I take a photo?" },
+      { "text": "Hamas?", "pronunciation": "ha-MAS", "meaning": "How much?" },
+      { "text": "Em i naispela tumas", "pronunciation": "em ee NICE-peh-la too-MAS", "meaning": "It is very beautiful" },
+      { "text": "Mi no save", "pronunciation": "mee no SA-veh", "meaning": "I don't know / I don't understand" },
+      { "text": "Lukim yu", "pronunciation": "LOOK-im yoo", "meaning": "See you / goodbye" }
+    ]
+  },
+  {
+    "id": "vivid-sydney",
+    "name": "Vivid Sydney",
+    "city": "Sydney",
+    "country": "Australia",
+    "continent": "oceania",
+    "kind": "lights",
+    "months": [5, 6],
+    "timing": "Twenty-three nights from late May into June, through the southern late autumn.",
+    "durationDays": 23,
+    "crowd": "immense",
+    "tagline": "A harbour city used as a projection surface for three weeks",
+    "summary": "Sydney gives its most recognisable buildings over to light artists: the Opera House sails, the Customs House, the Museum of Contemporary Art and a walking circuit of installations around the harbour, alongside a music programme and a series of talks.",
+    "history": "Vivid began in 2009 as Smart Light Sydney, a modest energy-efficiency showcase, and grew into the southern hemisphere's largest festival of light. Since 2016 the Opera House projections have been designed around First Nations art and storytelling under the title Lighting of the Sails, giving the festival's most photographed surface to Aboriginal artists.",
+    "traditions": [
+      "Lighting of the Sails, a commissioned artwork projected nightly onto the Opera House",
+      "The Light Walk, a several-kilometre circuit of installations from Circular Quay through the Botanic Garden",
+      "Vivid Music, with performances across the city including the Opera House concert hall",
+      "Vivid Ideas, a programme of public talks running through the same weeks",
+      "Interactive installations that respond to touch, sound or movement from the public"
+    ],
+    "dress": "Warm layers and a windproof jacket. Sydney's late autumn evenings are around twelve degrees and the harbour wind makes it feel colder. Comfortable shoes — the full Light Walk is several kilometres and most people do more than they planned.",
+    "etiquette": [
+      { "advice": "Follow the one-way crowd flow around Circular Quay on weekends. It is enforced by marshals for good reason.", "warning": false },
+      { "advice": "Interactive installations are meant to be touched; the rest are not. Read the sign before putting a hand on anything.", "warning": false },
+      { "advice": "Do not stop in the middle of the walkway to photograph. Step to the side, as everyone behind you is also walking.", "warning": false },
+      { "advice": "Acknowledge that the projections on the Opera House are First Nations artworks, not decoration, and credit the artist if you post them.", "warning": false }
+    ],
+    "budget": {
+      "dailyLowUsd": 60,
+      "dailyHighUsd": 220,
+      "note": "The light walk and projections are entirely free. Ticketed music and ideas events run 30 to 150 US dollars. Accommodation rises but not dramatically, as this is otherwise Sydney's shoulder season; a harbour ferry ride is the cheapest good view in the city."
+    },
+    "bestTime": "Lights run 18:00 to 23:00 nightly, with weeknights markedly quieter than Friday and Saturday. Start at Walsh Bay and walk east so you arrive at Circular Quay after the first crowd wave. A regular ferry to Manly gives you the whole harbour lit for the price of a normal fare.",
+    "language": "English",
+    "phrases": [
+      { "text": "G'day", "pronunciation": "guh-DAY", "meaning": "Hello" },
+      { "text": "How ya going?", "pronunciation": "how ya GO-ing", "meaning": "How are you?" },
+      { "text": "No worries", "pronunciation": "no WOR-eez", "meaning": "It's fine / you're welcome" },
+      { "text": "Arvo", "pronunciation": "AR-vo", "meaning": "Afternoon" },
+      { "text": "Ta", "pronunciation": "tah", "meaning": "Thanks" },
+      { "text": "The Quay", "pronunciation": "the KEY", "meaning": "Circular Quay, the harbour hub" },
+      { "text": "Opal card", "pronunciation": "OH-pal card", "meaning": "The transport payment card" },
+      { "text": "Heaps good", "pronunciation": "heeps GOOD", "meaning": "Very good" }
+    ]
+  }
+]

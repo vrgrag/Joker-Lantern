@@ -1,0 +1,324 @@
+[
+  {
+    "id": "carnevale-venezia",
+    "name": "Carnevale di Venezia",
+    "city": "Venice",
+    "country": "Italy",
+    "continent": "europe",
+    "kind": "carnival",
+    "months": [2, 3],
+    "timing": "Ends on Shrove Tuesday, which follows the date of Easter, so the two weeks before can fall anywhere from late January to early March.",
+    "durationDays": 17,
+    "crowd": "immense",
+    "tagline": "A city that puts on a face and stops asking who is behind it",
+    "summary": "For two weeks the alleys and squares of Venice fill with masked figures who say nothing and pose for anyone who asks. The formal balls are private and expensive; the street carnival is free and, for most visitors, the better half.",
+    "history": "Venice licensed masking as early as the thirteenth century, and by the eighteenth the mask had become a social solvent: behind it a servant could gamble beside a senator. Napoleon banned it in 1797 and it stayed dead for almost two centuries, revived in 1979 by a group of Venetians who wanted the winter city back from its own emptiness.",
+    "traditions": [
+      "The Flight of the Angel, when a costumed performer descends by wire from the campanile into Piazza San Marco",
+      "The bauta, a stark white mask with no mouth, worn with a black tricorn and cloak",
+      "The moretta, once a mute oval mask held in place by a button gripped between the teeth",
+      "Frittelle and galani, fried carnival pastries sold from every pasticceria for these weeks only",
+      "Private balls in the palazzi along the Grand Canal, some of them centuries old"
+    ],
+    "dress": "A mask alone is enough to join in, and simple plaster ones cost a few euros near Rialto. Full eighteenth-century costume is rented, not bought, and needs booking weeks ahead. Whatever you wear, wear waterproof boots: February is the season of acqua alta.",
+    "etiquette": [
+      { "advice": "Ask before photographing a costumed figure. Most will pose gladly, and many stand still expecting it.", "warning": false },
+      { "advice": "Do not touch a costume. The elaborate ones are hand-made and fragile, and their wearers have heard every apology already.", "warning": true },
+      { "advice": "Keep to the right in narrow calli and do not stop on bridges. Venetians are trying to get to work through your photograph.", "warning": false },
+      { "advice": "Sitting on the ground, on steps or on bridges in the historic centre is fined by the city.", "warning": true }
+    ],
+    "budget": {
+      "dailyLowUsd": 110,
+      "dailyHighUsd": 320,
+      "note": "Beds on the islands roughly double during carnival; Mestre on the mainland is a third of the price and twelve minutes by train. Costumed balls run from 200 to well over 1000 US dollars and are separate from everything above."
+    },
+    "bestTime": "The final weekend and Shrove Tuesday are the fullest and the most crushed. For photographs, be in Piazza San Marco or on the Riva degli Schiavoni between seven and nine in the morning, when the serious costumers pose in soft light and near-empty squares.",
+    "language": "Italian",
+    "phrases": [
+      { "text": "Buongiorno", "pronunciation": "bwon-JOR-no", "meaning": "Good morning" },
+      { "text": "Posso fare una foto?", "pronunciation": "POSS-o FAH-reh OO-na FOH-to", "meaning": "May I take a photo?" },
+      { "text": "Che bella maschera!", "pronunciation": "keh BELL-a MAS-keh-ra", "meaning": "What a beautiful mask!" },
+      { "text": "Permesso", "pronunciation": "per-MESS-o", "meaning": "Excuse me, may I get past" },
+      { "text": "Dov'è il vaporetto?", "pronunciation": "doh-VEH eel va-po-RET-to", "meaning": "Where is the water bus?" },
+      { "text": "Quanto costa?", "pronunciation": "KWAN-to COST-a", "meaning": "How much is it?" },
+      { "text": "Un'ombra, per favore", "pronunciation": "oon-OM-bra per fa-VO-reh", "meaning": "A small glass of wine, please" },
+      { "text": "Grazie mille", "pronunciation": "GRAT-see-eh MEE-leh", "meaning": "Thank you very much" }
+    ]
+  },
+  {
+    "id": "las-fallas",
+    "name": "Las Fallas",
+    "city": "Valencia",
+    "country": "Spain",
+    "continent": "europe",
+    "kind": "fire",
+    "months": [3],
+    "timing": "Fixed dates: the city fills from 15 March and everything burns on the night of 19 March, the feast of Saint Joseph.",
+    "durationDays": 5,
+    "crowd": "immense",
+    "tagline": "A year of sculpture built in the streets and burnt in one night",
+    "summary": "Valencia's neighbourhoods spend a year building satirical monuments up to twenty metres tall, install them at road junctions, and then set fire to all of them within the same hour. In between there is a daily gunpowder concert at two in the afternoon that you feel through the pavement.",
+    "history": "Carpenters once burnt their winter lamp stands and offcuts on the eve of their patron saint's day in March. The scrap piles acquired faces, the faces acquired politics, and by the twentieth century the neighbourhood committees were commissioning full artistic teams. UNESCO listed the festival in 2016. Each year one figure is voted out of the flames and kept in the city's Fallero Museum.",
+    "traditions": [
+      "La Plantà, the overnight installation on 15 March, when the finished monuments appear in the streets",
+      "La Mascletà, a rhythmic daylight gunpowder display in the Plaza del Ayuntamiento at exactly 14:00 every day",
+      "The Ofrenda de Flores, two days in which thousands in regional dress carry flowers to build a vast robe on a wooden Virgin",
+      "La Nit del Foc, the largest fireworks display, in the small hours of 19 March",
+      "La Cremà, the burning of every monument on the night of 19 March, the children's ones first"
+    ],
+    "dress": "Ordinary clothes, but natural fibres rather than synthetics if you plan to stand close to a burning falla, and closed shoes throughout — the streets are full of spent firecrackers. Bring ear protection for the Mascletà; it is far louder than it looks on video, and children are given it as a matter of course.",
+    "etiquette": [
+      { "advice": "Never pick up an unexploded firecracker. Local children throw them constantly and duds are common.", "warning": true },
+      { "advice": "Obey the firefighters' cordon at the Cremà without negotiation. They hose the surrounding balconies for a reason.", "warning": true },
+      { "advice": "The falleras in traditional dress are taking part in a religious offering, not performing. Photograph from a distance and let them pass.", "warning": false },
+      { "advice": "Lunch runs until four in the afternoon and dinner starts at nine. Turning up at six will find kitchens closed.", "warning": false }
+    ],
+    "budget": {
+      "dailyLowUsd": 85,
+      "dailyHighUsd": 220,
+      "note": "Rooms in Valencia can be four times the ordinary rate on 18 and 19 March and sell out by December. Nearly all of the festival itself is free and outdoors, so food and a bed are the whole cost."
+    },
+    "bestTime": "Arrive by 17 March so you see the monuments intact before the burning. For the Mascletà, be in the square by 13:15. On the night of the Cremà, choose one neighbourhood falla rather than the enormous municipal one; you will get within thirty metres instead of three hundred.",
+    "language": "Spanish and Valencian",
+    "phrases": [
+      { "text": "Bon dia", "pronunciation": "bon DEE-a", "meaning": "Good morning (Valencian)" },
+      { "text": "¿Dónde está la falla?", "pronunciation": "DON-deh es-TA la FA-ya", "meaning": "Where is the monument?" },
+      { "text": "¿A qué hora es la cremà?", "pronunciation": "a keh OR-a es la kreh-MA", "meaning": "What time is the burning?" },
+      { "text": "Con cuidado", "pronunciation": "kon kwee-DA-do", "meaning": "Carefully / mind out" },
+      { "text": "Una horchata, por favor", "pronunciation": "OO-na or-CHA-ta por fa-VOR", "meaning": "A tiger nut milk, please" },
+      { "text": "Está muy fuerte", "pronunciation": "es-TA mwee FWER-teh", "meaning": "It is very loud" },
+      { "text": "¿Puedo pasar?", "pronunciation": "PWEH-do pa-SAR", "meaning": "May I get through?" },
+      { "text": "Muchas gracias", "pronunciation": "MOO-chas GRA-see-as", "meaning": "Thank you very much" }
+    ]
+  },
+  {
+    "id": "up-helly-aa",
+    "name": "Up Helly Aa",
+    "city": "Lerwick, Shetland",
+    "country": "United Kingdom",
+    "continent": "europe",
+    "kind": "fire",
+    "months": [1],
+    "timing": "The last Tuesday of January, on an island where the sun rises after nine and sets before four.",
+    "durationDays": 1,
+    "crowd": "intimate",
+    "tagline": "A thousand torches, a full-size galley, and the sea taking it back",
+    "summary": "Shetland's largest fire festival ends with almost a thousand costumed men marching in ranks with burning torches, circling a replica Viking galley they built themselves, and throwing the torches into it until it burns to the waterline. Then the whole island dances until dawn.",
+    "history": "Nineteenth-century Lerwick saw in the new year by dragging burning tar barrels through the streets, which the town eventually banned as a public danger. What replaced it in the 1880s was a deliberately Norse invention: this is North Atlantic Britain claiming its Scandinavian half. The galley and the guizer costumes are made new each year by the squads who march behind them.",
+    "traditions": [
+      "The Guizer Jarl and his squad, dressed as a Norse warband and named a decade in advance",
+      "The Bill, a satirical proclamation about the year's local scandals, posted at the Market Cross at dawn",
+      "The torchlit procession, nearly a thousand strong, forming ranks in the dark",
+      "The burning of the galley, built over months and destroyed in twenty minutes",
+      "The halls, a dozen venues where squads perform sketches through the night and everyone dances between them"
+    ],
+    "dress": "The coldest, most waterproof clothing you own, and then a layer more. Late January in Shetland means near-freezing horizontal rain off the Atlantic. Waterproof trousers and a hat are not excessive. Torch sparks fall on the crowd, so a coat you do not mind marking.",
+    "etiquette": [
+      { "advice": "Hall entry is by invitation only. Ask locally and be gracious if none appears; many are family events.", "warning": true },
+      { "advice": "Keep well back from the marching ranks. The torches are real, the wind is strong, and the marchers cannot stop.", "warning": true },
+      { "advice": "This is a working community's own night, not a tourist show. Buy your drinks, thank your hosts, and do not treat squads as scenery.", "warning": false },
+      { "advice": "Book accommodation a year ahead. Lerwick has a few hundred beds and they go the previous January.", "warning": false }
+    ],
+    "budget": {
+      "dailyLowUsd": 120,
+      "dailyHighUsd": 260,
+      "note": "The overnight ferry from Aberdeen costs 40 to 130 US dollars each way with a cabin and is a large part of the trip. The festival itself is free to watch."
+    },
+    "bestTime": "The procession forms around 19:00 and the galley burns near 20:15. Stand along the route rather than at the burning site itself, where the crowd is deepest — the ranks of torches moving through a dark town are the image people remember.",
+    "language": "English, with Shetland dialect",
+    "phrases": [
+      { "text": "Whit like?", "pronunciation": "whit LIKE", "meaning": "How are you? (Shetland greeting)" },
+      { "text": "Aye, no bad", "pronunciation": "eye no BAD", "meaning": "Fine, thanks" },
+      { "text": "Peerie", "pronunciation": "PEER-ee", "meaning": "Small" },
+      { "text": "Guizer", "pronunciation": "GY-zer", "meaning": "A costumed participant" },
+      { "text": "Da Jarl", "pronunciation": "da YARL", "meaning": "The chief of the festival" },
+      { "text": "Whaar's da hall?", "pronunciation": "wharz da HAL", "meaning": "Where is the hall?" },
+      { "text": "Bonnie nicht", "pronunciation": "BON-ee NICHT", "meaning": "A fine night" },
+      { "text": "Gjaan tae da burnin", "pronunciation": "gyahn tay da BURN-in", "meaning": "Going to the burning" }
+    ]
+  },
+  {
+    "id": "fete-des-lumieres",
+    "name": "Fête des Lumières",
+    "city": "Lyon",
+    "country": "France",
+    "continent": "europe",
+    "kind": "lights",
+    "months": [12],
+    "timing": "Four nights around 8 December, the date fixed by a promise the city made in 1852.",
+    "durationDays": 4,
+    "crowd": "immense",
+    "tagline": "A city that lights its windows because it once said it would",
+    "summary": "Lyon turns its facades, hills and rivers into forty-odd light installations by artists from around the world, and two million people walk between them in the cold. Underneath the spectacle is something quieter: households still put candles in their windows on 8 December.",
+    "history": "A statue of the Virgin was to be unveiled on 8 September 1852 and floods delayed it to 8 December. That evening a storm threatened the ceremony too, then cleared, and the people of Lyon lit candles in their windows unprompted. They have done it every year since. The contemporary art festival grew around that habit in the 1980s and now dwarfs it.",
+    "traditions": [
+      "Lumignons, small candles in coloured glass set on every windowsill on 8 December",
+      "Large-scale projection mapping on the Cathédrale Saint-Jean and the Place des Terreaux",
+      "The climb to the Basilica of Fourvière, lit above the city on its hill",
+      "Vin chaud and marrons chauds sold from stalls in the Presqu'île",
+      "Lumignons du Coeur, a charity installation of candles arranged by the public"
+    ],
+    "dress": "Serious winter clothing and shoes you can walk ten kilometres in. Most visitors cover far more ground than they expect, on cobbles, in near-freezing damp. Gloves matter because you will have your phone out.",
+    "etiquette": [
+      { "advice": "Follow the marked one-way circuits. With two million people in a narrow peninsula they are a safety measure, not a suggestion.", "warning": true },
+      { "advice": "Do not lean on or climb installation structures. Many are lightweight and hold expensive projectors.", "warning": false },
+      { "advice": "Keep the candle displays on private windowsills out of your hands; they belong to the households behind them.", "warning": false },
+      { "advice": "Greet shopkeepers with bonjour before saying anything else. In France, skipping it reads as rudeness.", "warning": false }
+    ],
+    "budget": {
+      "dailyLowUsd": 95,
+      "dailyHighUsd": 240,
+      "note": "The installations are free. Hotels triple and are booked by September; Villeurbanne or Part-Dieu are cheaper and on the metro. Budget for restaurant reservations, which are essential on these nights."
+    },
+    "bestTime": "Installations run roughly 20:00 to 23:00, with the two hours after opening the most crowded. The 8th itself is the fullest night; the first evening is calmer and everything is already lit. Start at Fourvière for the overview, then walk down.",
+    "language": "French",
+    "phrases": [
+      { "text": "Bonsoir", "pronunciation": "bon-SWAR", "meaning": "Good evening" },
+      { "text": "Excusez-moi", "pronunciation": "ex-kew-zay MWA", "meaning": "Excuse me" },
+      { "text": "Où est l'installation?", "pronunciation": "oo eh lan-sta-la-SYON", "meaning": "Where is the installation?" },
+      { "text": "Un vin chaud, s'il vous plaît", "pronunciation": "un van SHOH seel voo PLEH", "meaning": "A mulled wine, please" },
+      { "text": "C'est magnifique", "pronunciation": "seh man-yee-FEEK", "meaning": "It is magnificent" },
+      { "text": "Je cherche le métro", "pronunciation": "zhuh SHERSH luh may-TRO", "meaning": "I am looking for the metro" },
+      { "text": "Il fait froid", "pronunciation": "eel feh FRWA", "meaning": "It is cold" },
+      { "text": "Merci beaucoup", "pronunciation": "mer-SEE bo-KOO", "meaning": "Thank you very much" }
+    ]
+  },
+  {
+    "id": "koelner-karneval",
+    "name": "Kölner Karneval",
+    "city": "Cologne",
+    "country": "Germany",
+    "continent": "europe",
+    "kind": "carnival",
+    "months": [2, 3],
+    "timing": "The season opens on 11 November at 11:11, but the six days that matter run from the Thursday before Ash Wednesday, whose date follows Easter.",
+    "durationDays": 6,
+    "crowd": "immense",
+    "tagline": "The Rhineland's licensed week of misrule, in costume, in the street",
+    "summary": "For six days Cologne stops working and dresses up — not in gowns but in whatever is funny — and drinks Kölsch in the street from morning onward. Rose Monday brings a parade several kilometres long that throws sweets into the crowd by the tonne.",
+    "history": "The Rhineland carnival in its modern form was organised in 1823, partly as a way of mocking the Prussian occupation under cover of costume: the guard uniforms in the parades are parodies of Prussian ones, and the salute is deliberately sloppy. The songs are in Kölsch dialect and function as a civic anthem book that everyone in the city knows by heart.",
+    "traditions": [
+      "Weiberfastnacht on the Thursday, when women cut off men's ties and the street carnival begins at 11:11",
+      "Rosenmontag, the great Monday parade, with floats caricaturing the year's politicians",
+      "Kamelle, the sweets and flowers thrown from floats and shouted for by name",
+      "Kölsch served in slim 200ml glasses, replaced automatically until you cover the glass with a beer mat",
+      "The Nubbel, a straw figure burnt on Tuesday night to carry away the week's sins"
+    ],
+    "dress": "Costume is close to compulsory in the centre; going without marks you out more than any outfit could. It does not need to be clever — a wig and a jacket will do, and shops sell cheap ones everywhere from January. Warm layers underneath, because you will be outside all day in February.",
+    "etiquette": [
+      { "advice": "Put your beer mat on top of your glass when you have had enough, or another Kölsch will simply arrive.", "warning": false },
+      { "advice": "Bützchen, the small kiss on the cheek, is traditional but always optional. A refusal is normal and must be respected instantly.", "warning": true },
+      { "advice": "Do not wear anything resembling a real military or police uniform. The parody uniforms are specific and the real ones are illegal to imitate.", "warning": true },
+      { "advice": "Say Kölle Alaaf, not Helau. Helau belongs to Düsseldorf and Mainz, and Cologne will let you know.", "warning": false }
+    ],
+    "budget": {
+      "dailyLowUsd": 80,
+      "dailyHighUsd": 190,
+      "note": "Parades and street carnival are free. Hotel rates in the centre double or triple; Deutz across the river or a day trip from Bonn or Düsseldorf keeps costs ordinary. Costume from 20 US dollars."
+    },
+    "bestTime": "Rose Monday's parade starts around 10:00 and takes hours to pass; stand near the end of the route where the crowd is thinner and the floats still have sweets. The Thursday opening in the Altstadt is the most purely local day of the six.",
+    "language": "German, with Kölsch dialect",
+    "phrases": [
+      { "text": "Kölle Alaaf!", "pronunciation": "KUR-luh a-LAAF", "meaning": "The carnival cheer of Cologne" },
+      { "text": "Guten Morgen", "pronunciation": "GOO-ten MOR-gen", "meaning": "Good morning" },
+      { "text": "Ein Kölsch, bitte", "pronunciation": "ine KURLSH BIT-uh", "meaning": "One Kölsch, please" },
+      { "text": "Kamelle!", "pronunciation": "ka-MEL-uh", "meaning": "Sweets! (shouted at floats)" },
+      { "text": "Entschuldigung", "pronunciation": "ent-SHOOL-di-goong", "meaning": "Excuse me / sorry" },
+      { "text": "Wo ist die Toilette?", "pronunciation": "vo ist dee toy-LET-uh", "meaning": "Where is the toilet?" },
+      { "text": "Nein, danke", "pronunciation": "nine DAN-kuh", "meaning": "No, thank you" },
+      { "text": "Die Rechnung, bitte", "pronunciation": "dee RESH-noong BIT-uh", "meaning": "The bill, please" }
+    ]
+  },
+  {
+    "id": "midsommar",
+    "name": "Midsommar",
+    "city": "Dalarna",
+    "country": "Sweden",
+    "continent": "europe",
+    "kind": "harvest",
+    "months": [6],
+    "timing": "The Friday between 19 and 25 June, with the celebration itself on the Saturday. The country effectively closes.",
+    "durationDays": 2,
+    "crowd": "intimate",
+    "tagline": "The shortest night of the year, spent outdoors with flowers in your hair",
+    "summary": "Sweden's most important secular holiday is a village-green affair: a leaf-covered pole raised in a meadow, ring dances that adults perform without embarrassment, a long lunch of pickled herring and new potatoes, and a sky that never quite goes dark.",
+    "history": "The midsummer pole predates any written record of it and the ring dances around it are documented from the medieval period, when the church attached the date to Saint John the Baptist. What has changed is scale: this was the rural year's hinge, and it survived urbanisation because Swedes leave the cities for it, returning to family summer houses in a migration that empties Stockholm for a weekend.",
+    "traditions": [
+      "Raising the midsommarstång, a cross-beamed pole dressed in birch leaves and wildflowers",
+      "Små grodorna, the small frogs ring dance, performed by everyone regardless of age",
+      "A lunch of pickled herring, new potatoes with dill, soured cream and strawberries",
+      "Snapsvisor, short drinking songs sung standing before each shot of aquavit",
+      "Picking seven kinds of wildflower in silence and sleeping on them to dream of a future spouse"
+    ],
+    "dress": "Light summer clothes with a warm layer and rain shell, because Swedish midsummer weather is genuinely unpredictable. A flower crown, worn by all ages and both sexes, is made on the day from what grows in the field. Shoes you can stand in wet grass in.",
+    "etiquette": [
+      { "advice": "Take your shoes off inside a Swedish home, without being asked. This is not negotiable anywhere in the country.", "warning": true },
+      { "advice": "Wait for the host's skål before drinking, meet everyone's eyes as you raise the glass, and meet them again as you lower it.", "warning": false },
+      { "advice": "Bring something — flowers, strawberries, a bottle. Arriving empty-handed at a private midsummer is noticed.", "warning": false },
+      { "advice": "Do not expect shops, restaurants or public transport to run normally. Buy food on the Thursday.", "warning": true }
+    ],
+    "budget": {
+      "dailyLowUsd": 100,
+      "dailyHighUsd": 230,
+      "note": "The public celebrations in places like Leksand and Rättvik are free. Sweden is expensive and midsummer weekend accommodation in Dalarna books out months ahead; a hostel bed or campsite is by far the cheapest route."
+    },
+    "bestTime": "The pole is raised late morning and the dancing runs through the afternoon — that is the part worth travelling for. Leksand and Rättvik in Dalarna hold the largest traditional celebrations. Stay out past midnight to see how little the sky darkens.",
+    "language": "Swedish",
+    "phrases": [
+      { "text": "Hej", "pronunciation": "hey", "meaning": "Hello" },
+      { "text": "Glad midsommar!", "pronunciation": "glahd MID-som-ar", "meaning": "Happy midsummer!" },
+      { "text": "Skål", "pronunciation": "skoal", "meaning": "Cheers" },
+      { "text": "Tack så mycket", "pronunciation": "tak so MEE-ket", "meaning": "Thank you very much" },
+      { "text": "Var är dansen?", "pronunciation": "var air DAN-sen", "meaning": "Where is the dancing?" },
+      { "text": "Det är vackert", "pronunciation": "deh air VAK-ert", "meaning": "It is beautiful" },
+      { "text": "Jag heter...", "pronunciation": "yah HEH-ter", "meaning": "My name is..." },
+      { "text": "Hej då", "pronunciation": "hey DOH", "meaning": "Goodbye" }
+    ]
+  },
+  {
+    "id": "notting-hill-carnival",
+    "name": "Notting Hill Carnival",
+    "city": "London",
+    "country": "United Kingdom",
+    "continent": "europe",
+    "kind": "carnival",
+    "months": [8],
+    "timing": "The August bank holiday weekend, meaning the Sunday and Monday at the end of August.",
+    "durationDays": 2,
+    "crowd": "immense",
+    "tagline": "Caribbean carnival built on a London street after a bad year",
+    "summary": "Two million people fill a few square kilometres of west London for a Caribbean carnival with mas bands in feathered costume, static sound systems shaking whole terraces, and steel pan played at a level that reduces everything else to background.",
+    "history": "It grew from two roots: an indoor Caribbean carnival organised by Claudia Jones in 1959 after the previous year's racist attacks in Notting Hill, and a local children's street party in 1966. The two merged into a Trinidadian-style street carnival that became a statement of belonging by a community that had been told it did not belong. It is now the largest street festival in Europe.",
+    "traditions": [
+      "J'ouvert at dawn on Monday, when participants cover each other in paint, powder and chocolate",
+      "Mas bands in full feathered costume parading the three-mile route",
+      "Panorama, the steel band competition held on the Saturday in Emslie Horniman's Pleasance",
+      "Around thirty static sound systems, each with its own genre and its own devoted crowd",
+      "Jerk chicken, curry goat and roti sold from front gardens along the route"
+    ],
+    "dress": "Clothes and shoes you are willing to write off, especially on J'ouvert morning, when paint is the point. Otherwise light layers and the most comfortable trainers you own. Take a small crossbody bag, not a backpack, and carry as little as possible.",
+    "etiquette": [
+      { "advice": "Ask before joining a mas band's section. Costumed players have paid for their place and the band is a formation, not a crowd.", "warning": true },
+      { "advice": "Do not touch anyone's costume or headdress. They cost hundreds and are wired together.", "warning": true },
+      { "advice": "Sunday is the family day and Monday is the bigger, later one. If you are bringing children, come on Sunday.", "warning": false },
+      { "advice": "Use cash at food stalls and agree the price before you order. Phone signal collapses under the crowd.", "warning": false }
+    ],
+    "budget": {
+      "dailyLowUsd": 40,
+      "dailyHighUsd": 130,
+      "note": "The carnival itself is free. Costs are food, drink and London transport. Playing mas with a band is a separate 300 to 700 US dollars for the costume and is booked months in advance."
+    },
+    "bestTime": "J'ouvert starts around 06:00 on Monday and is the rawest hour of the weekend. The parade runs roughly 10:00 to 19:00 both days. Enter from Westbourne Park or Kensal Green rather than Notting Hill Gate, and know that stations close without warning once density rises.",
+    "language": "English, with Caribbean patois",
+    "phrases": [
+      { "text": "Wine", "pronunciation": "wine", "meaning": "The hip-rolling carnival dance" },
+      { "text": "Mas", "pronunciation": "mass", "meaning": "Masquerade — the costumed bands" },
+      { "text": "J'ouvert", "pronunciation": "JOO-vay", "meaning": "The dawn opening of carnival" },
+      { "text": "Soca", "pronunciation": "SO-ka", "meaning": "The uptempo music that drives the parade" },
+      { "text": "Lime", "pronunciation": "lime", "meaning": "To hang out with friends" },
+      { "text": "Whappen?", "pronunciation": "WHAP-en", "meaning": "What's happening? / how are you?" },
+      { "text": "Irie", "pronunciation": "eye-REE", "meaning": "All good" },
+      { "text": "Big up", "pronunciation": "big UP", "meaning": "Respect to you" }
+    ]
+  }
+]

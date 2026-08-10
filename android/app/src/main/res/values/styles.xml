@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Window shown while the process starts. Removed automatically once the
+         Flutter engine draws its first frame. -->
+    <style name="LaunchTheme" parent="@android:style/Theme.Black.NoTitleBar">
+        <item name="android:windowBackground">@drawable/launch_background</item>
+    </style>
+    <!-- Window used from the moment the process is up until Flutter renders,
+         and behind the Flutter UI afterwards. It stays on the brand colour so
+         there is no bright frame between the launch screen and the app. -->
+    <style name="NormalTheme" parent="@android:style/Theme.Black.NoTitleBar">
+        <item name="android:windowBackground">@color/brand_night</item>
+    </style>
+</resources>

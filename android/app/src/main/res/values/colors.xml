@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#1D0D28</color>
+    <!-- Brand night. Used for every window drawn before Flutter's first
+         frame, so the app never flashes white on launch. -->
+    <color name="brand_night">#1D0D28</color>
+</resources>

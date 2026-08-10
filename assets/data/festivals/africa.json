@@ -1,0 +1,232 @@
+[
+  {
+    "id": "timkat",
+    "name": "Timkat",
+    "city": "Gondar",
+    "country": "Ethiopia",
+    "continent": "africa",
+    "kind": "water",
+    "months": [1],
+    "timing": "Fixed on 19 January in the Ethiopian calendar, or the 20th in a leap year. Ethiopia keeps its own calendar and its own clock.",
+    "durationDays": 3,
+    "crowd": "busy",
+    "tagline": "The Ark carried out of the church, and a whole city baptised again at dawn",
+    "summary": "Ethiopian Orthodox priests carry the tabot — a replica of the Ark of the Covenant that gives each church its authority — in procession under embroidered umbrellas, keep vigil beside water overnight, and at dawn bless the crowd by immersion. In Gondar this happens in a seventeenth-century stone bathing pool.",
+    "history": "Timkat celebrates the baptism of Christ in the Jordan. What makes it distinct is the tabot: in Ethiopian Orthodoxy no church is consecrated without one, and it is normally hidden in the holy of holies. Once a year it leaves the building, wrapped in cloth on a priest's head, and the whole town walks with it. Fasilides' Bath in Gondar, built as a royal pool in the 1600s, is flooded for the occasion.",
+    "traditions": [
+      "The tabot carried in procession under ceremonial umbrellas, wrapped so it is never seen",
+      "An overnight vigil beside the water with chanting, drums and the sistrum",
+      "The dawn blessing, when the priest sprinkles or immerses the crowd in renewal of baptism",
+      "Debtera, church scholars, dancing with prayer staffs and drums in a slow shoulder-shaking rhythm",
+      "White cotton shamma worn by nearly everyone present, turning the crowd a single colour"
+    ],
+    "dress": "White is the convention and is worn by almost everyone; a white cotton shawl bought locally lets you blend in respectfully. Cover shoulders and knees, and women should carry a headscarf for church grounds. Layers for a cold highland dawn at 2,100 metres, and shoes you can take off outside churches.",
+    "etiquette": [
+      { "advice": "Remove your shoes before entering any church compound, and do not step onto the carpeted ground in front of the tabot.", "warning": true },
+      { "advice": "Never try to photograph the tabot itself or get in front of the procession. Photograph the crowd, not the object.", "warning": true },
+      { "advice": "Men and women stand on separate sides in and around churches. Follow whichever side you belong to.", "warning": true },
+      { "advice": "Expect to be splashed at dawn and take it as intended. Protect cameras rather than dodging the blessing.", "warning": false }
+    ],
+    "budget": {
+      "dailyLowUsd": 40,
+      "dailyHighUsd": 130,
+      "note": "The procession is free; Fasilides' Bath charges a site entry fee. Gondar's hotels fill and raise rates for the three days. Domestic flights with Ethiopian Airlines are far cheaper if you flew into the country with them."
+    },
+    "bestTime": "The tabot leaves the churches in the afternoon of the eve, and the blessing at Fasilides' Bath is at dawn on the 19th — be in place by 05:30. Lalibela offers the same festival among rock-hewn churches; Gondar offers the water. Note that Ethiopia counts hours from sunrise, so confirm times carefully.",
+    "language": "Amharic",
+    "phrases": [
+      { "text": "Selam", "pronunciation": "se-LAM", "meaning": "Hello / peace" },
+      { "text": "Endemin neh / nesh?", "pronunciation": "en-de-MIN neh / nesh", "meaning": "How are you? (to a man / a woman)" },
+      { "text": "Ameseginalehu", "pronunciation": "a-me-se-gi-NA-le-hu", "meaning": "Thank you" },
+      { "text": "Melkam Timkat", "pronunciation": "mel-KAM TIM-kat", "meaning": "Happy Timkat" },
+      { "text": "Sint new?", "pronunciation": "sint NEW", "meaning": "How much is it?" },
+      { "text": "Photo mansat echelalehu?", "pronunciation": "FO-to man-SAT e-che-LA-le-hu", "meaning": "May I take a photo?" },
+      { "text": "Ishi", "pronunciation": "I-shee", "meaning": "OK / agreed" },
+      { "text": "Yikirta", "pronunciation": "yi-KIR-ta", "meaning": "Excuse me / sorry" }
+    ]
+  },
+  {
+    "id": "kaapse-klopse",
+    "name": "Kaapse Klopse",
+    "city": "Cape Town",
+    "country": "South Africa",
+    "continent": "africa",
+    "kind": "carnival",
+    "months": [1],
+    "timing": "Fixed on 2 January, known locally as Tweede Nuwe Jaar — the second new year.",
+    "durationDays": 1,
+    "crowd": "busy",
+    "tagline": "The one day off enslaved people were given, still being taken",
+    "summary": "Thousands of minstrels in satin suits and painted faces march from District Six through the centre of Cape Town with banjos, ghoema drums and brass, competing troupe against troupe. It is joyful and it is pointed: the date is the anniversary of the single annual holiday granted to the enslaved.",
+    "history": "Enslaved people at the Cape were given 2 January off, the day after their owners' new year, and made it their own carnival. After emancipation in 1834 the tradition hardened into troupes, and it absorbed the style of visiting American minstrel companies in the 1880s — the painted faces are a reclaiming of that mockery. Apartheid's destruction of District Six scattered the troupes to the Cape Flats, and they still march back into the city each year.",
+    "traditions": [
+      "Troupes of a hundred or more in matching satin, each with its own colours and sponsor",
+      "The ghoema drum, a small barrel drum that gives Cape carnival music its rhythm",
+      "Moppies, comic songs in Afrikaans with sharp local satire",
+      "The Nagtroepe, choirs that sing through the streets on new year's eve before the day itself",
+      "Competitions at the Athlone Stadium in the weeks that follow, judged on music, drill and costume"
+    ],
+    "dress": "Light summer clothes and serious sun protection: this is the height of the southern summer and the march runs through the middle of the day. A hat, sunscreen and water. The southeaster wind can be fierce, so nothing that blows away.",
+    "etiquette": [
+      { "advice": "Understand the history before you photograph the painted faces. Asking a troupe member about their troupe will get you a better answer than a caption you invent.", "warning": true },
+      { "advice": "Do not walk into the road between troupes. The march is a drill and troupes are judged on holding formation.", "warning": false },
+      { "advice": "Support the troupes if you can — most are funded by their own communities on the Cape Flats.", "warning": false },
+      { "advice": "Keep valuables out of sight in the dense sections of the route, as in any large city crowd.", "warning": false }
+    ],
+    "budget": {
+      "dailyLowUsd": 50,
+      "dailyHighUsd": 150,
+      "note": "The street march is free. Grandstand seating along the route costs around 15 to 30 US dollars and is worth it for shade and a sightline. Cape Town is at peak season with peak accommodation prices in early January."
+    },
+    "bestTime": "The march sets off around 11:00 from District Six and takes most of the afternoon to work through the centre. Wale Street and Adderley Street give the best views. Come the night before for the Nagtroepe choirs, which most visitors miss entirely.",
+    "language": "Afrikaans and English",
+    "phrases": [
+      { "text": "Goeiedag", "pronunciation": "HOO-yuh-dach", "meaning": "Good day (Afrikaans)" },
+      { "text": "Hoe gaan dit?", "pronunciation": "hoo HAAN dit", "meaning": "How are you?" },
+      { "text": "Dankie", "pronunciation": "DUN-kee", "meaning": "Thank you" },
+      { "text": "Lekker", "pronunciation": "LEK-ker", "meaning": "Great / enjoyable" },
+      { "text": "Hoeveel kos dit?", "pronunciation": "HOO-fale kos dit", "meaning": "How much does it cost?" },
+      { "text": "Klopse", "pronunciation": "KLOP-suh", "meaning": "The minstrel troupes" },
+      { "text": "Tweede Nuwe Jaar", "pronunciation": "TWEE-duh NOO-vuh yaar", "meaning": "Second New Year — the day itself" },
+      { "text": "Totsiens", "pronunciation": "tot-SEENS", "meaning": "Goodbye" }
+    ]
+  },
+  {
+    "id": "fes-sacred-music",
+    "name": "Fes Festival of World Sacred Music",
+    "city": "Fes",
+    "country": "Morocco",
+    "continent": "africa",
+    "kind": "music",
+    "months": [5, 6],
+    "timing": "Nine days in late May or June, set each year by the organisers and announced several months ahead.",
+    "durationDays": 9,
+    "crowd": "intimate",
+    "tagline": "Sufi, gospel, qawwali and plainchant, in a medieval city built for sound",
+    "summary": "Musicians from every religious tradition perform in the courtyards, gardens and gates of the oldest continuously inhabited medina in the world. It was founded on an explicit argument: that the sacred music of different faiths sounds better together than apart.",
+    "history": "The festival was created in 1994 by the Moroccan scholar Faouzi Skali in response to the first Gulf War, as an attempt to set religious traditions beside one another as music rather than as politics. It has since brought Sufi brotherhoods, Byzantine choirs, Indian classical singers and West African griots to the same stages, and the United Nations has cited it as a contribution to dialogue between civilisations.",
+    "traditions": [
+      "Main concerts at Bab Al Makina, a monumental gate used as an open-air stage",
+      "Afternoon Sufi Nights in the Dar Tazi gardens, free and open to all",
+      "Intimate recitals in riad courtyards and the Batha Museum's ancient barbary oak",
+      "A parallel forum of talks on culture, faith and the city",
+      "Andalusian and Gnawa ensembles from Morocco alongside the international programme"
+    ],
+    "dress": "Modest dress covering shoulders and knees, in a conservative Muslim city; women will be more comfortable with longer sleeves and a scarf to hand. Evenings are cool after very hot days. Shoes with grip for the medina's steep, polished lanes.",
+    "etiquette": [
+      { "advice": "Ask before photographing people in the medina, especially women, and accept a refusal.", "warning": true },
+      { "advice": "During Ramadan years when the dates fall close, do not eat, drink or smoke in the street during daylight.", "warning": true },
+      { "advice": "Hire an official guide with a badge for the medina rather than accepting help from someone who approaches you.", "warning": false },
+      { "advice": "Applaud at the end of a piece, not during it. Much of the programme is devotional rather than performance.", "warning": false }
+    ],
+    "budget": {
+      "dailyLowUsd": 55,
+      "dailyHighUsd": 190,
+      "note": "The Sufi Nights and several medina events are free. Ticketed concerts run 20 to 90 US dollars, with passes for the full programme. Riads in the medina are excellent value outside the festival week and roughly double during it."
+    },
+    "bestTime": "The opening night at Bab Al Makina is the largest production of the week. The free Sufi Nights in the Dar Tazi gardens, from about 16:30, are where most visitors say the festival actually lives. Arrive a day early to walk the medina before the crowds.",
+    "language": "Arabic and French",
+    "phrases": [
+      { "text": "As-salamu alaykum", "pronunciation": "as-sa-LAM-u a-LAY-kum", "meaning": "Peace be upon you — the standard greeting" },
+      { "text": "Shukran", "pronunciation": "SHOOK-ran", "meaning": "Thank you" },
+      { "text": "La, shukran", "pronunciation": "la SHOOK-ran", "meaning": "No, thank you" },
+      { "text": "Bshhal hada?", "pronunciation": "bish-HAL HA-da", "meaning": "How much is this?" },
+      { "text": "Fin kayn...?", "pronunciation": "feen KAYN", "meaning": "Where is...?" },
+      { "text": "Mumkin nsawwar?", "pronunciation": "MOOM-kin n-SAW-war", "meaning": "May I take a photo?" },
+      { "text": "Zwin bezzaf", "pronunciation": "zween be-ZAAF", "meaning": "Very beautiful" },
+      { "text": "Bslama", "pronunciation": "b-sla-MA", "meaning": "Goodbye" }
+    ]
+  },
+  {
+    "id": "gerewol",
+    "name": "Gerewol",
+    "city": "In-Gall region",
+    "country": "Niger",
+    "continent": "africa",
+    "kind": "music",
+    "months": [9],
+    "timing": "At the end of the rainy season, usually September, when the Wodaabe clans converge on the salt pastures. Dates are set by the herders, not a calendar.",
+    "durationDays": 7,
+    "crowd": "intimate",
+    "tagline": "A courtship contest in which the men are judged on their beauty",
+    "summary": "Wodaabe herders gather after the rains for a week of markets, negotiation and the Gerewol: a line of young men in elaborate makeup dancing for hours in the sun, rolling their eyes and baring their teeth, while young women walk the line and choose.",
+    "history": "The Wodaabe are a nomadic Fulani group whose year turns on water and pasture. The end-of-rains gathering, the Cure Salée, is when scattered families meet at the salt-rich grazing near In-Gall to trade news, arrange marriages and settle disputes. The Gerewol dance within it inverts the usual arrangement: it is the men who ornament themselves and are appraised, on criteria the Wodaabe name precisely — height, white teeth, the whites of the eyes, and the symmetry of the face.",
+    "traditions": [
+      "Yaake, the beauty dance, in which men hold a line for hours displaying eyes and teeth",
+      "Ochre and yellow face paint, kohl-lined eyes and a white line drawn down the nose to lengthen it",
+      "Ostrich feather headdresses that add height, one of the judged qualities",
+      "Ruume, a welcome dance that opens the gathering across clans",
+      "The Cure Salée market, where camels, salt and cloth change hands alongside the courtship"
+    ],
+    "dress": "Loose, long, light clothing that covers arms and legs against sun and dust, plus a scarf for wind-blown sand — a Tuareg-style chèche is worth buying locally. Closed shoes. Everything you bring should tolerate being dusty for a week.",
+    "etiquette": [
+      { "advice": "Come with a Wodaabe or Tuareg guide who has arranged your presence. Arriving uninvited at a family gathering is not acceptable.", "warning": true },
+      { "advice": "Always ask before photographing, and pay what your guide advises. Photography here is negotiated, not taken.", "warning": true },
+      { "advice": "Do not step into or across the dance line. Its formation is the entire point of the contest.", "warning": true },
+      { "advice": "Check current government travel advice for the Sahel before committing. Security conditions in Niger change quickly and access is sometimes closed.", "warning": true }
+    ],
+    "budget": {
+      "dailyLowUsd": 120,
+      "dailyHighUsd": 350,
+      "note": "This is not an independent trip. Organised expeditions from Niamey or Agadez with vehicles, camping and guides run 150 to 350 US dollars a day and are effectively the only way to attend responsibly."
+    },
+    "bestTime": "The dancing is strongest in the late afternoon, when the low sun lights the makeup and the men have been holding the line for hours. Plan a week on the ground: the exact days are decided locally and shift with the rains and the pasture.",
+    "language": "Fula (Fulfulde)",
+    "phrases": [
+      { "text": "Jam waali", "pronunciation": "jam WAA-lee", "meaning": "Good morning (did you sleep in peace)" },
+      { "text": "Jam tan", "pronunciation": "jam TAN", "meaning": "Peace only — the standard reply" },
+      { "text": "A jaraama", "pronunciation": "a ja-RAA-ma", "meaning": "Thank you" },
+      { "text": "No mbiyeteda?", "pronunciation": "no m-bee-YEH-teh-da", "meaning": "What is your name?" },
+      { "text": "Mi yidi", "pronunciation": "mee YEE-dee", "meaning": "I like it" },
+      { "text": "Mbede yiide natde", "pronunciation": "m-BEH-deh YEE-deh NAT-deh", "meaning": "I would like to take a photo" },
+      { "text": "Jam hiiri", "pronunciation": "jam HEE-ree", "meaning": "Good evening" },
+      { "text": "Useko", "pronunciation": "oo-SEH-ko", "meaning": "Please / kindly" }
+    ]
+  },
+  {
+    "id": "umhlanga",
+    "name": "Umhlanga Reed Dance",
+    "city": "Ludzidzini",
+    "country": "Eswatini",
+    "continent": "africa",
+    "kind": "harvest",
+    "months": [8, 9],
+    "timing": "Eight days in late August or early September, set each year by the royal astronomers according to the moon.",
+    "durationDays": 8,
+    "crowd": "busy",
+    "tagline": "Tens of thousands of young women cutting reeds for the Queen Mother's windbreak",
+    "summary": "Unmarried women and girls from across Eswatini travel to the royal village, cut reeds from the riverbanks, carry them back in a column that takes hours to pass, and lay them at the Queen Mother's residence — then dance before the royal family in ordered regiments.",
+    "history": "Umhlanga in its present form dates from the 1940s, developed from the older umchwasho chastity rite. Its practical purpose is real: the reeds repair the windbreak around the Queen Mother's homestead. Its social purpose is to gather the young women of the kingdom, reinforce solidarity between regions, and pay respect to the Queen Mother, who holds a constitutional role alongside the King.",
+    "traditions": [
+      "The reed cutting, done at night and by day at rivers assigned to each regiment",
+      "The delivery of the reeds to the Queen Mother's residence at Ludzidzini",
+      "Regiments organised by district, each with its own leader and its own song",
+      "The dancing days, when the regiments perform in sequence before the royal family",
+      "Beadwork, sashes and tassels that mark region, age group and rank"
+    ],
+    "dress": "For visitors, modest everyday clothes: covered shoulders, and a skirt or trousers rather than shorts. Sun protection and water for long hours outdoors. The participants' dress is ceremonial and specific to them, and is not something for visitors to imitate.",
+    "etiquette": [
+      { "advice": "Photography is permitted at the public dancing but ask before taking close portraits, and never photograph the royal family without permission.", "warning": true },
+      { "advice": "Do not point at the King or the Queen Mother. Pointing at royalty is a serious offence in Eswatini.", "warning": true },
+      { "advice": "Stay in the visitors' areas and follow the marshals. The regiments' route and formation are strictly ordered.", "warning": true },
+      { "advice": "Discuss the ceremony respectfully. It is a national institution and outsiders' commentary on it is not always welcome.", "warning": false }
+    ],
+    "budget": {
+      "dailyLowUsd": 45,
+      "dailyHighUsd": 140,
+      "note": "Attendance is free and open to the public, with a small charge for a camera permit in some years. Eswatini accommodation is modest and inexpensive; the Ezulwini valley near Ludzidzini has the most options and fills for the main days."
+    },
+    "bestTime": "The final two days, when the regiments dance before the royal family, are the public heart of it. Arrive by mid-morning to get a place in the visitors' stand. The reed delivery on the preceding day is quieter and, for many, more striking.",
+    "language": "siSwati",
+    "phrases": [
+      { "text": "Sawubona", "pronunciation": "sa-woo-BO-na", "meaning": "Hello (to one person)" },
+      { "text": "Sanibonani", "pronunciation": "sa-nee-bo-NA-nee", "meaning": "Hello (to several people)" },
+      { "text": "Unjani?", "pronunciation": "oon-JA-nee", "meaning": "How are you?" },
+      { "text": "Ngiyabonga", "pronunciation": "ngee-ya-BON-ga", "meaning": "Thank you" },
+      { "text": "Yebo", "pronunciation": "YEH-bo", "meaning": "Yes" },
+      { "text": "Kumnandzi", "pronunciation": "koom-NAND-zee", "meaning": "It is lovely" },
+      { "text": "Ngingatsatsa sitfombe?", "pronunciation": "ngin-ga-TSA-tsa see-TFOM-beh", "meaning": "May I take a photo?" },
+      { "text": "Sala kahle", "pronunciation": "SA-la KA-shleh", "meaning": "Goodbye (stay well)" }
+    ]
+  }
+]

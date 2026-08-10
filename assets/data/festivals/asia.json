@@ -1,0 +1,370 @@
+[
+  {
+    "id": "diwali",
+    "name": "Diwali",
+    "city": "Varanasi",
+    "country": "India",
+    "continent": "asia",
+    "kind": "lights",
+    "months": [10, 11],
+    "timing": "The new moon of the Hindu month of Kartika, which falls in late October or November. The main night is the third of five.",
+    "durationDays": 5,
+    "crowd": "immense",
+    "tagline": "A subcontinent putting a small flame in every doorway on the darkest night",
+    "summary": "The festival of lights is five days of cleaning, gifts, sweets and oil lamps, culminating in a night when hundreds of millions of households line their thresholds with flame. In Varanasi it continues two weeks later into Dev Deepawali, when the entire riverfront is lit.",
+    "history": "Diwali gathers several stories: Rama's return to Ayodhya after fourteen years of exile, Krishna's defeat of Narakasura, and the worship of Lakshmi, goddess of prosperity, who is said to enter only lit and orderly homes. It is observed across Hinduism, Jainism, Sikhism and Buddhism with different reasons attached, which is part of why it became a national holiday rather than a sectarian one.",
+    "traditions": [
+      "Diyas, small clay oil lamps set along thresholds, walls and window ledges",
+      "Rangoli, geometric patterns drawn on the floor in coloured powder, rice and flowers",
+      "Lakshmi Puja on the main night, when households open their doors and account books for the goddess",
+      "Sweets — barfi, ladoo, jalebi — exchanged with neighbours in enormous quantity",
+      "Dev Deepawali in Varanasi fifteen days later, when every step of every ghat carries a lamp"
+    ],
+    "dress": "Bright colours; black is avoided as inauspicious. Modest cover for shoulders and knees, and something you can slip off easily at every temple and many homes. Cotton, since even November in the north can be warm by day. Avoid loose synthetics near lamps and fireworks.",
+    "etiquette": [
+      { "advice": "Remove your shoes before entering any home or temple, and step over the threshold rather than on it.", "warning": true },
+      { "advice": "Give and receive with the right hand, or with both. The left hand alone is impolite.", "warning": true },
+      { "advice": "If you are invited to a Lakshmi Puja, bring sweets or dried fruit, and do not bring alcohol or leather.", "warning": true },
+      { "advice": "Air quality after the main night is among the worst of the year in northern cities. Anyone with asthma should plan around it.", "warning": true }
+    ],
+    "budget": {
+      "dailyLowUsd": 30,
+      "dailyHighUsd": 110,
+      "note": "The festival costs nothing to witness. Domestic flights and trains are at their most expensive and fullest of the year, and must be booked six to eight weeks ahead. Varanasi hotel rates on the river double for Dev Deepawali."
+    },
+    "bestTime": "The main night, from dusk onward, when lamps are lit street by street. In Varanasi, take a boat on the Ganges at dusk during Dev Deepawali — from the water you see all eighty-odd ghats lit at once, which is not visible from land.",
+    "language": "Hindi",
+    "phrases": [
+      { "text": "Namaste", "pronunciation": "na-mas-TAY", "meaning": "Hello, with palms together" },
+      { "text": "Diwali ki shubhkamnayein", "pronunciation": "di-WA-li kee shoobh-kam-na-YEN", "meaning": "Diwali greetings" },
+      { "text": "Dhanyavaad", "pronunciation": "DHAN-ya-vaad", "meaning": "Thank you" },
+      { "text": "Kitne ka hai?", "pronunciation": "KIT-neh ka HAI", "meaning": "How much is it?" },
+      { "text": "Bahut sundar", "pronunciation": "ba-HOOT SOON-dar", "meaning": "Very beautiful" },
+      { "text": "Ghat kahan hai?", "pronunciation": "ghaat ka-HAAN hai", "meaning": "Where are the river steps?" },
+      { "text": "Main samajh nahin paaya", "pronunciation": "main sa-MAJH na-HEEN PAA-ya", "meaning": "I did not understand" },
+      { "text": "Paani, kripya", "pronunciation": "PAA-nee KRIP-ya", "meaning": "Water, please" }
+    ]
+  },
+  {
+    "id": "holi",
+    "name": "Holi",
+    "city": "Mathura and Vrindavan",
+    "country": "India",
+    "continent": "asia",
+    "kind": "spring",
+    "months": [3],
+    "timing": "The full moon of the month of Phalguna, in late February or March. The bonfire is the night before, the colour is the following morning.",
+    "durationDays": 2,
+    "crowd": "immense",
+    "tagline": "The one day a year when the social order is suspended in a cloud of pigment",
+    "summary": "An evening bonfire that burns away the old year, then a morning in which everyone in the street throws coloured powder and water at everyone else without regard for age, caste or income. Mathura and Vrindavan, where Krishna is said to have grown up, celebrate for a week rather than a day.",
+    "history": "The bonfire commemorates Holika, who burned while the boy Prahlada she meant to kill survived — the burning of arrogance. The colour play is tied to Krishna, who complained to his mother about his dark skin beside Radha's fairness and was told to colour her face however he liked. The temporary levelling of hierarchy is a documented part of the festival going back centuries.",
+    "traditions": [
+      "Holika Dahan, the bonfire on the eve, walked around clockwise by families",
+      "Gulal, dry coloured powder, thrown by hand and pressed onto cheeks as a greeting",
+      "Lathmar Holi in Barsana, where women drive men off with long sticks in a ritual battle",
+      "Thandai, a spiced milk drink, sometimes prepared with bhang — cannabis — and not always labelled",
+      "Gujiya, a sweet stuffed pastry made in every household for the day"
+    ],
+    "dress": "White clothes you intend to throw away, because the point is that they will not be white by noon. Oil your hair and exposed skin beforehand so pigment washes out. Sunglasses to protect your eyes, and a waterproof pouch or nothing at all for your phone.",
+    "etiquette": [
+      { "advice": "Ask before applying colour to anyone, particularly women, and stop the moment it is unwelcome. Bura na mano, Holi hai is not a licence.", "warning": true },
+      { "advice": "Do not accept thandai from strangers without asking whether it contains bhang. A large dose is a very long day.", "warning": true },
+      { "advice": "Buy natural, plant-based colours. Cheap industrial pigment contains metal salts that burn skin and eyes.", "warning": true },
+      { "advice": "Women travelling alone should join a group or a hosted celebration in Mathura and Vrindavan, where crowds are dense and harassment is a known problem.", "warning": true }
+    ],
+    "budget": {
+      "dailyLowUsd": 25,
+      "dailyHighUsd": 95,
+      "note": "Colours cost a couple of dollars. Almost everything closes for the day, so buy food the evening before. Mathura and Vrindavan are a two-hour drive from Delhi and accommodation there is limited and books out weeks ahead."
+    },
+    "bestTime": "Colour play runs from about 09:00 to 13:00 and stops almost as abruptly as it starts; afternoons are for bathing and visiting. In the Braj region the celebration spreads over a week before the main day, with Lathmar Holi in Barsana roughly a week earlier — far less crowded and far more distinctive.",
+    "language": "Hindi",
+    "phrases": [
+      { "text": "Bura na mano, Holi hai", "pronunciation": "BOO-ra na MA-no HO-li hai", "meaning": "Don't take offence, it's Holi" },
+      { "text": "Holi ki shubhkamnayein", "pronunciation": "HO-li kee shoobh-kam-na-YEN", "meaning": "Holi greetings" },
+      { "text": "Kya main rang laga sakta hoon?", "pronunciation": "kya main rang la-GA SAK-ta hoon", "meaning": "May I apply colour?" },
+      { "text": "Nahin, dhanyavaad", "pronunciation": "na-HEEN DHAN-ya-vaad", "meaning": "No, thank you" },
+      { "text": "Rang", "pronunciation": "rang", "meaning": "Colour" },
+      { "text": "Bas, bahut ho gaya", "pronunciation": "bas ba-HOOT ho GA-ya", "meaning": "Enough, that's plenty" },
+      { "text": "Isme bhang hai?", "pronunciation": "IS-meh bhang hai", "meaning": "Does this contain bhang?" },
+      { "text": "Paani kahan hai?", "pronunciation": "PAA-nee ka-HAAN hai", "meaning": "Where is water?" }
+    ]
+  },
+  {
+    "id": "songkran",
+    "name": "Songkran",
+    "city": "Chiang Mai",
+    "country": "Thailand",
+    "continent": "asia",
+    "kind": "water",
+    "months": [4],
+    "timing": "Fixed on 13 to 15 April, the Thai new year, in the hottest month of the Thai year.",
+    "durationDays": 3,
+    "crowd": "immense",
+    "tagline": "A new year rinsed off with water, at forty degrees, for three days",
+    "summary": "What began as pouring a little scented water over Buddha images and the hands of elders has become a nationwide water fight. Chiang Mai's moat becomes a three-day battle line, but the mornings in the temples still hold the quiet ritual the whole thing grew out of.",
+    "history": "Songkran marks the sun's move into Aries and takes its name from a Sanskrit word for passage. The traditional acts are cleaning the house, bathing Buddha statues, and pouring water over the hands of parents and elders to ask their blessing — the water is a mark of respect and renewal. The street-wide version is a modern amplification, and Thailand's tourism boom made Chiang Mai its epicentre.",
+    "traditions": [
+      "Rot nam dam hua, pouring scented water over elders' hands to receive their blessing",
+      "Song nam phra, bathing Buddha images with jasmine water at the temple",
+      "Sand pagodas built in temple grounds, returning the earth carried out on visitors' feet",
+      "The Phra Singh procession through Chiang Mai on 13 April",
+      "Three days of water throwing along the moat road, with pickup trucks carrying barrels"
+    ],
+    "dress": "Quick-drying clothes and sandals with grip; you will be soaked continuously for three days. A waterproof phone pouch is essential rather than optional. For temple visits in the morning, cover shoulders and knees and bring a dry change.",
+    "etiquette": [
+      { "advice": "Never throw water at a monk, and do not splash anyone elderly, a baby, or someone clearly on their way to work.", "warning": true },
+      { "advice": "Do not touch anyone's head, even in play. It is the most sacred part of the body in Thai culture.", "warning": true },
+      { "advice": "Use clean water. Ice water and dirty canal water both cause real harm and are widely resented.", "warning": true },
+      { "advice": "Road deaths spike enormously over Songkran. Do not ride a motorbike during the three days, however short the trip.", "warning": true }
+    ],
+    "budget": {
+      "dailyLowUsd": 35,
+      "dailyHighUsd": 120,
+      "note": "A water gun costs a few dollars. Chiang Mai accommodation doubles and books months ahead; domestic flights are the most expensive of the year. Most businesses close, so plan around limited services."
+    },
+    "bestTime": "Go to a temple between 07:00 and 09:00 on 13 April to see the traditional rites before the streets fill. The water fight runs roughly 10:00 to 19:00 all three days, heaviest along the moat at Tha Phae Gate. The 15th is calmer if three days is too many.",
+    "language": "Thai",
+    "phrases": [
+      { "text": "Sawasdee khrap / kha", "pronunciation": "sa-wat-DEE krap / ka", "meaning": "Hello (men say khrap, women kha)" },
+      { "text": "Sawasdee pee mai", "pronunciation": "sa-wat-DEE pee MAI", "meaning": "Happy new year" },
+      { "text": "Khop khun khrap / kha", "pronunciation": "kop-KOON krap / ka", "meaning": "Thank you" },
+      { "text": "Mai pen rai", "pronunciation": "mai pen RAI", "meaning": "It's nothing / no worries" },
+      { "text": "Yut, por laew", "pronunciation": "yoot por LAEW", "meaning": "Stop, that's enough" },
+      { "text": "Nam", "pronunciation": "nahm", "meaning": "Water" },
+      { "text": "Tao rai khrap / kha?", "pronunciation": "tao RAI krap / ka", "meaning": "How much is it?" },
+      { "text": "Hong nam yu nai?", "pronunciation": "hong nahm yoo NAI", "meaning": "Where is the toilet?" }
+    ]
+  },
+  {
+    "id": "loi-krathong",
+    "name": "Loi Krathong",
+    "city": "Sukhothai",
+    "country": "Thailand",
+    "continent": "asia",
+    "kind": "water",
+    "months": [11],
+    "timing": "The full moon of the twelfth lunar month, usually in November, when the rivers are at their highest and clearest.",
+    "durationDays": 3,
+    "crowd": "busy",
+    "tagline": "Setting a small lit raft on the water and letting the year's grudges go with it",
+    "summary": "People float banana-leaf vessels holding a candle, incense and a coin onto rivers and ponds, asking the water goddess's pardon for the year's pollution and sending their own resentments downstream. Sukhothai holds it among the ruins of Thailand's first capital.",
+    "history": "The festival is documented in Sukhothai from the thirteenth century and blends a Brahmanic apology to Ganga, the river goddess, with Buddhist merit-making. The northern Lanna kingdom's parallel festival, Yi Peng, releases paper sky lanterns instead, and the two now overlap in Chiang Mai, which is why the sky and river fill on the same night.",
+    "traditions": [
+      "Krathong, a float made from a banana-tree trunk section, folded leaves, a candle and three incense sticks",
+      "Cutting a lock of hair or a fingernail into the float to send away the past year's misfortune",
+      "Yi Peng sky lanterns in the north, released in their thousands on the same nights",
+      "Loi Krathong in Sukhothai Historical Park, floated among thirteenth-century temple ruins",
+      "Sound and light performances retelling the founding of the Sukhothai kingdom"
+    ],
+    "dress": "Light clothes for a warm evening, with shoulders and knees covered for the temple grounds. Thai traditional dress is widely worn and can be rented cheaply in Sukhothai and Chiang Mai. Shoes that come off easily, and a torch for unlit paths by the water.",
+    "etiquette": [
+      { "advice": "Buy a krathong made of banana leaf and flowers, not polystyrene. Municipalities pull thousands out of the water each year.", "warning": true },
+      { "advice": "Sky lanterns are restricted near airports and banned outright on some nights. Releasing one where it is prohibited carries a heavy fine.", "warning": true },
+      { "advice": "Cover shoulders and knees inside temple grounds, and never point your feet at a Buddha image.", "warning": true },
+      { "advice": "Do not step over someone's krathong or reach into the water to retrieve one. Once launched it belongs to the river.", "warning": false }
+    ],
+    "budget": {
+      "dailyLowUsd": 30,
+      "dailyHighUsd": 100,
+      "note": "A krathong costs one to three US dollars from street vendors. Sukhothai Historical Park charges a small entry fee with a supplement on festival nights. The commercial Yi Peng mass lantern releases near Chiang Mai are ticketed separately at 100 to 350 US dollars."
+    },
+    "bestTime": "Floats go on the water after dark on the main night, from about 19:00. Sukhothai's ruins are lit and far less crowded than Chiang Mai. If you want both river floats and sky lanterns, Chiang Mai is the place, but book many months ahead.",
+    "language": "Thai",
+    "phrases": [
+      { "text": "Sawasdee khrap / kha", "pronunciation": "sa-wat-DEE krap / ka", "meaning": "Hello" },
+      { "text": "Krathong", "pronunciation": "kra-TONG", "meaning": "The floating vessel" },
+      { "text": "Suay mak", "pronunciation": "soo-EYE mahk", "meaning": "Very beautiful" },
+      { "text": "Khop khun khrap / kha", "pronunciation": "kop-KOON krap / ka", "meaning": "Thank you" },
+      { "text": "Tao rai?", "pronunciation": "tao RAI", "meaning": "How much?" },
+      { "text": "Mae nam", "pronunciation": "mae NAHM", "meaning": "River" },
+      { "text": "Chan chorb mak", "pronunciation": "chan CHORP mahk", "meaning": "I like it very much" },
+      { "text": "Kho thot", "pronunciation": "kor TOHT", "meaning": "Excuse me / sorry" }
+    ]
+  },
+  {
+    "id": "gozan-okuribi",
+    "name": "Gozan no Okuribi",
+    "city": "Kyoto",
+    "country": "Japan",
+    "continent": "asia",
+    "kind": "fire",
+    "months": [8],
+    "timing": "Fixed on 16 August, the final night of Obon, when the spirits of the dead are sent back.",
+    "durationDays": 1,
+    "crowd": "immense",
+    "tagline": "Five giant characters burnt into the hills to see the dead home",
+    "summary": "On the last night of Obon, five enormous bonfire figures are lit in sequence on the mountains that ring Kyoto — a character meaning great, a torii gate, a boat — each burning for about half an hour to light the way for ancestral spirits returning to the other world.",
+    "history": "Obon is a Buddhist observance of some fifteen centuries in Japan, in which the dead are believed to return to their households for a few days each summer. The Kyoto fires are recorded from at least the seventeenth century and are maintained by the villages at the foot of each mountain, who cut, stack and carry the wood by hand every year and hold the right to light it.",
+    "traditions": [
+      "The Daimonji fire on Mount Nyoigatake, a character 160 metres across, lit first at 20:00",
+      "Four further fires lit at five-minute intervals: Myo-Ho, Funagata, Hidari Daimonji and Toriigata",
+      "Bon odori, community circle dances held in neighbourhoods through the Obon week",
+      "Ozen, offerings of food set out at home altars for returning relatives",
+      "Toro nagashi, small lanterns floated on the Hirosawa pond and the Horikawa river the same night"
+    ],
+    "dress": "Yukata, the light cotton summer kimono, is worn by many and can be rented in Kyoto for an afternoon. Otherwise the lightest clothing you own: mid-August in Kyoto is thirty-five degrees with very high humidity, and the evening barely cools. A fan and water are not optional.",
+    "etiquette": [
+      { "advice": "Keep your voice low. This is a memorial rite, and the crowds along the river watch it largely in silence.", "warning": true },
+      { "advice": "Do not use flash or a tripod in the packed viewing spots along the Kamo river.", "warning": false },
+      { "advice": "Take all your rubbish with you. Public bins are almost nonexistent in Japan and the riverbanks are left spotless.", "warning": true },
+      { "advice": "Do not block the narrow residential lanes in the viewing districts; people live behind those doors.", "warning": false }
+    ],
+    "budget": {
+      "dailyLowUsd": 90,
+      "dailyHighUsd": 250,
+      "note": "Watching from the street or riverbank is free. Kyoto is at its most expensive and fullest in mid-August, and rooms need booking four to six months ahead. Hotel rooftop viewing packages run from 80 US dollars upward."
+    },
+    "bestTime": "The first fire is lit at exactly 20:00 and the last at 20:20; each burns roughly thirty minutes. Be in place by 19:00. The Kamo river banks around Demachiyanagi see the Daimonji clearly; Funaokayama park gives a chance at several fires at once.",
+    "language": "Japanese",
+    "phrases": [
+      { "text": "Konbanwa", "pronunciation": "kon-BAN-wa", "meaning": "Good evening" },
+      { "text": "Sumimasen", "pronunciation": "soo-mee-ma-SEN", "meaning": "Excuse me / sorry" },
+      { "text": "Arigatou gozaimasu", "pronunciation": "a-ree-GA-toh go-ZAI-mas", "meaning": "Thank you very much" },
+      { "text": "Kirei desu ne", "pronunciation": "kee-RAY des neh", "meaning": "It's beautiful, isn't it" },
+      { "text": "Doko desu ka?", "pronunciation": "DO-ko des ka", "meaning": "Where is it?" },
+      { "text": "Shashin ii desu ka?", "pronunciation": "sha-SHIN ee des ka", "meaning": "Is a photo alright?" },
+      { "text": "Ikura desu ka?", "pronunciation": "ee-KOO-ra des ka", "meaning": "How much is it?" },
+      { "text": "Atsui desu ne", "pronunciation": "a-TSOO-ee des neh", "meaning": "It's hot, isn't it" }
+    ]
+  },
+  {
+    "id": "nebuta-matsuri",
+    "name": "Nebuta Matsuri",
+    "city": "Aomori",
+    "country": "Japan",
+    "continent": "asia",
+    "kind": "lights",
+    "months": [8],
+    "timing": "Fixed on 2 to 7 August, at the height of the northern Japanese summer.",
+    "durationDays": 6,
+    "crowd": "immense",
+    "tagline": "Warrior figures in painted paper, lit from inside, pushed through the streets by hundreds",
+    "summary": "Aomori builds around twenty vast lantern floats each year — warriors and demons in washi paper over wire frames, up to nine metres wide and lit from within — and pushes them through the city at night, followed by thousands of costumed dancers who invite anyone properly dressed to join.",
+    "history": "The festival's origin is contested; the most durable account ties it to the custom of floating lanterns to drive off summer sleepiness before the harvest. The floats grew from hand-carried lanterns into the current engineering feat, built over a year in public workshops by named artists whose reputations rest on them. On the final night the best floats are mounted on barges and taken out to sea under fireworks.",
+    "traditions": [
+      "Nebuta floats, painted washi over wire, lit internally, built by master artists across a year",
+      "Haneto dancers in a specific costume, leaping and shouting rassera as they move with the floats",
+      "The rule that anyone in the correct haneto costume may join the dance without registering",
+      "The final day's afternoon parade, followed by the sea procession and fireworks",
+      "Bells sewn onto the haneto costume, shaken loose and given away as good luck charms"
+    ],
+    "dress": "To dance, you need the full haneto costume — yukata, flowered hat, sash and bells — which is rented in Aomori for around 30 US dollars from shops and hotels. To watch, the lightest summer clothes; northern Japan in August is hot and very humid at night.",
+    "etiquette": [
+      { "advice": "You may only join the dance in complete, correct costume. Turning up in half of it will politely but firmly be refused.", "warning": true },
+      { "advice": "If a haneto's bell falls off and someone hands it to you, that is a gift. Say thank you and keep it.", "warning": false },
+      { "advice": "Do not touch the floats. The paper is fragile, expensive and irreplaceable within the festival.", "warning": true },
+      { "advice": "Stay behind the rope line unless you are dancing. The floats are turned by crews who cannot see the crowd.", "warning": true }
+    ],
+    "budget": {
+      "dailyLowUsd": 85,
+      "dailyHighUsd": 220,
+      "note": "Street viewing is free; reserved kerbside seats cost about 20 US dollars and sell out. Haneto costume rental around 30. Aomori's hotels book out by spring; Hirosaki, forty minutes by train, is the usual fallback."
+    },
+    "bestTime": "Evening parades run 19:10 to 21:00 from 2 to 6 August. The 7th is different: an afternoon parade followed by the floats going out to sea from about 19:15 with fireworks over them. Arrive an hour early for a kerb position anywhere on the route.",
+    "language": "Japanese",
+    "phrases": [
+      { "text": "Rassera!", "pronunciation": "RAS-seh-ra", "meaning": "The dancers' shout during the parade" },
+      { "text": "Konbanwa", "pronunciation": "kon-BAN-wa", "meaning": "Good evening" },
+      { "text": "Sugoi desu ne", "pronunciation": "SOO-goy des neh", "meaning": "That's amazing, isn't it" },
+      { "text": "Haneto", "pronunciation": "ha-neh-TOH", "meaning": "The costumed leaping dancers" },
+      { "text": "Sumimasen", "pronunciation": "soo-mee-ma-SEN", "meaning": "Excuse me" },
+      { "text": "Kore wa nan desu ka?", "pronunciation": "KO-reh wa nan des ka", "meaning": "What is this?" },
+      { "text": "Arigatou gozaimasu", "pronunciation": "a-ree-GA-toh go-ZAI-mas", "meaning": "Thank you very much" },
+      { "text": "Doko de kariraremasu ka?", "pronunciation": "DO-ko deh ka-ree-ra-reh-mas ka", "meaning": "Where can I rent one?" }
+    ]
+  },
+  {
+    "id": "pingxi-lantern",
+    "name": "Pingxi Sky Lantern Festival",
+    "city": "Pingxi, New Taipei",
+    "country": "Taiwan",
+    "continent": "asia",
+    "kind": "lights",
+    "months": [2],
+    "timing": "The fifteenth day of the first lunar month, the Lantern Festival that closes lunar new year, so February or very late January.",
+    "durationDays": 1,
+    "crowd": "immense",
+    "tagline": "Wishes written in brush ink and sent up over a mountain valley",
+    "summary": "In a narrow valley an hour from Taipei, thousands of paper sky lanterns are released together in timed waves, each carrying wishes brushed onto its four sides. It closes the fifteen days of lunar new year and is Taiwan's most photographed night.",
+    "history": "Pingxi's lanterns began as a distress signal. The valley was remote and vulnerable to bandits in the nineteenth century, and villagers who had fled to the hills sent up lanterns to tell those behind that it was safe to return. The signal for safety became a signal for hope, and the practice merged with the Lantern Festival that ends the lunar new year.",
+    "traditions": [
+      "Brushing wishes in ink on all four faces of a paper lantern before releasing it",
+      "Colour-coded lanterns, each hue standing for a different kind of wish — health, study, love, wealth",
+      "Timed mass releases, several hundred lanterns going up together on a countdown",
+      "The Bombing of Master Handan in Taitung and the Yanshui Beehive Fireworks on the same date elsewhere in Taiwan",
+      "Lanterns hung along the old railway line through the village"
+    ],
+    "dress": "Warm, waterproof layers. February in the Pingxi valley is cold, and it rains often — this is one of the wettest districts in Taiwan. Shoes with grip for wet steps and a compact umbrella that will not become a hazard in a dense crowd.",
+    "etiquette": [
+      { "advice": "Only release lanterns at the official sites. Elsewhere it is prohibited and the fire risk in the surrounding hills is real.", "warning": true },
+      { "advice": "Hold the lantern until the hot air fills it fully. Letting go early sends it into the crowd.", "warning": true },
+      { "advice": "Queue as directed. Taiwanese crowd management at this event is orderly and pushing is conspicuous.", "warning": false },
+      { "advice": "Take your rubbish out with you; the valley is small and cleared by volunteers.", "warning": false }
+    ],
+    "budget": {
+      "dailyLowUsd": 45,
+      "dailyHighUsd": 130,
+      "note": "A lantern costs 5 to 10 US dollars at the village; the mass release sites hand out free lanterns by ballot, applied for online weeks ahead. Trains and shuttle buses from Taipei are a few dollars and extremely crowded — allow three hours each way."
+    },
+    "bestTime": "Mass releases run from about 18:00 to 21:00 in timed waves. Go up on the earlier waves and stay for a later one to photograph from a distance. Pingxi Old Street and Shifen release lanterns all year round if the festival crowds are too much.",
+    "language": "Mandarin Chinese",
+    "phrases": [
+      { "text": "Nǐ hǎo", "pronunciation": "nee HOW", "meaning": "Hello" },
+      { "text": "Xièxie", "pronunciation": "SHYEH-shyeh", "meaning": "Thank you" },
+      { "text": "Duōshǎo qián?", "pronunciation": "dwor-SHAO chyen", "meaning": "How much is it?" },
+      { "text": "Tiān dēng", "pronunciation": "tyen DUNG", "meaning": "Sky lantern" },
+      { "text": "Hěn piàoliang", "pronunciation": "hun PYAO-lyang", "meaning": "Very beautiful" },
+      { "text": "Xīnnián kuàilè", "pronunciation": "shin-NYEN KWHY-luh", "meaning": "Happy new year" },
+      { "text": "Qǐngwèn, cèsuǒ zài nǎlǐ?", "pronunciation": "ching-WUN tsuh-SWOR dzai NA-lee", "meaning": "Excuse me, where is the toilet?" },
+      { "text": "Duìbùqǐ", "pronunciation": "dway-boo-CHEE", "meaning": "Sorry / excuse me" }
+    ]
+  },
+  {
+    "id": "chuseok",
+    "name": "Chuseok",
+    "city": "Andong",
+    "country": "South Korea",
+    "continent": "asia",
+    "kind": "harvest",
+    "months": [9, 10],
+    "timing": "The fifteenth day of the eighth lunar month, at the full moon, so mid-September to early October.",
+    "durationDays": 3,
+    "crowd": "busy",
+    "tagline": "The whole country goes home to thank the harvest and the dead who made it",
+    "summary": "Korea's harvest festival empties the cities as families return to ancestral hometowns to hold a memorial rite, tend graves and eat the first food of the new harvest. Andong, with its preserved village and mask-dance tradition, is where the public side of it is most visible.",
+    "history": "Chuseok is recorded in the Silla kingdom as the conclusion of a month-long weaving contest between two teams of court women, the losers providing the feast. It became the year's principal harvest thanksgiving, structured around Confucian ancestral rites: the family shows the ancestors the first fruits of what they made possible. It remains the largest annual movement of people in Korea.",
+    "traditions": [
+      "Charye, the memorial table set with new rice, fruit and wine in a fixed arrangement",
+      "Seongmyo and beolcho, visiting family graves and clearing the grass from them",
+      "Songpyeon, half-moon rice cakes stuffed with sesame or bean and steamed over pine needles",
+      "Ganggangsullae, a women's circle dance performed under the full moon",
+      "Hahoe mask dance drama in Andong, a village satire of monks and aristocrats performed for centuries"
+    ],
+    "dress": "Autumn layers; Korean September is mild by day and cool at night. Hanbok, the traditional dress, is worn by many families and rentable in Andong and Seoul, often with free palace entry attached. Shoes that slip off easily, since you will remove them constantly.",
+    "etiquette": [
+      { "advice": "Take your shoes off before stepping onto any raised floor, and never point your feet at an elder.", "warning": true },
+      { "advice": "Receive and pour with two hands, and turn your head away when drinking in front of someone older.", "warning": true },
+      { "advice": "If invited to a charye rite, watch and follow rather than improvising. The order of bows and dishes is fixed.", "warning": true },
+      { "advice": "Expect intercity transport to be booked out and roads to be at a standstill. Reserve trains the moment they open, a month ahead.", "warning": true }
+    ],
+    "budget": {
+      "dailyLowUsd": 60,
+      "dailyHighUsd": 170,
+      "note": "Public folk performances are free or a few dollars. Many restaurants and shops close for the three days, though palaces and museums in Seoul open free of charge to visitors in hanbok. Book the KTX to Andong as early as possible."
+    },
+    "bestTime": "The middle day, at the full moon, is the centre. In Andong, the Mask Dance Festival is usually scheduled to overlap and runs daytime performances at Hahoe village. In Seoul, the palaces put on free folk programmes and are unusually quiet because everyone has left the city.",
+    "language": "Korean",
+    "phrases": [
+      { "text": "Annyeonghaseyo", "pronunciation": "an-nyong-ha-SEH-yo", "meaning": "Hello" },
+      { "text": "Chuseok jal bonaeseyo", "pronunciation": "CHOO-sok jal bo-neh-SEH-yo", "meaning": "Have a good Chuseok" },
+      { "text": "Gamsahamnida", "pronunciation": "kam-sa-HAM-ni-da", "meaning": "Thank you" },
+      { "text": "Jeogiyo", "pronunciation": "cho-GEE-yo", "meaning": "Excuse me (to get attention)" },
+      { "text": "Eolmayeyo?", "pronunciation": "ol-ma-YEH-yo", "meaning": "How much is it?" },
+      { "text": "Masisseoyo", "pronunciation": "ma-SHISS-o-yo", "meaning": "It's delicious" },
+      { "text": "Songpyeon", "pronunciation": "song-PYON", "meaning": "The half-moon harvest rice cake" },
+      { "text": "Joesonghamnida", "pronunciation": "chweh-song-HAM-ni-da", "meaning": "I'm sorry" }
+    ]
+  }
+]

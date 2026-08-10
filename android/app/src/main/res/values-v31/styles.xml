@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 12 draws its own splash from the adaptive icon and ignores
+         windowBackground, so the brand colour has to be declared through the
+         splash screen API as well. -->
+    <style name="LaunchTheme" parent="@android:style/Theme.Black.NoTitleBar">
+        <item name="android:windowSplashScreenBackground">@color/brand_night</item>
+        <item name="android:windowBackground">@color/brand_night</item>
+    </style>
+    <style name="NormalTheme" parent="@android:style/Theme.Black.NoTitleBar">
+        <item name="android:windowBackground">@color/brand_night</item>
+    </style>
+</resources>

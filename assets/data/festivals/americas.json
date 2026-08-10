@@ -1,0 +1,278 @@
+[
+  {
+    "id": "carnaval-rio",
+    "name": "Carnaval do Rio",
+    "city": "Rio de Janeiro",
+    "country": "Brazil",
+    "continent": "americas",
+    "kind": "carnival",
+    "months": [2, 3],
+    "timing": "The five days ending on Ash Wednesday, whose date follows Easter, so late February or early March.",
+    "durationDays": 5,
+    "crowd": "immense",
+    "tagline": "Two carnivals at once: a ticketed competition and a free city-wide street party",
+    "summary": "Everyone knows the Sambadrome, where samba schools of three thousand people each compete on a purpose-built parade strip through the night. Fewer visitors realise that the larger event is the blocos — hundreds of free street parties across the city, some of them half a million people behind one truck.",
+    "history": "Portuguese entrudo, a rough pre-Lent water-throwing custom, met the drumming and dance of enslaved West Africans in Rio's ports. The samba schools grew out of the working-class hill neighbourhoods in the 1920s as mutual-aid societies with a parade attached, and were policed as subversive before becoming the city's official face. The Sambadrome, designed by Oscar Niemeyer, opened in 1984 to give that parade a permanent home.",
+    "traditions": [
+      "The Special Group parades in the Sambadrome across Sunday and Monday nights, each school judged on ten criteria",
+      "Blocos, free street parties that begin weeks before carnival proper and run all day",
+      "The enredo, a school's annual theme, written as a song the whole crowd sings for eighty minutes",
+      "The bateria, a percussion section of three hundred drummers holding the tempo for the entire school",
+      "Cordão da Bola Preta, the oldest surviving bloco, parading in the centre on carnival Saturday"
+    ],
+    "dress": "As little as the heat allows, in cheap clothes you can sweat through and get beer spilt on. Closed shoes rather than sandals for the blocos, where the ground is glass and the crowd is dense. A hat and reapplied sunscreen; February in Rio regularly passes forty degrees.",
+    "etiquette": [
+      { "advice": "Carry a photocopy of your passport, a small amount of cash and nothing else. Leave the phone at the hotel or accept you may lose it.", "warning": true },
+      { "advice": "A kiss is asked for, not taken. The old idea that carnival suspends consent is neither true nor tolerated.", "warning": true },
+      { "advice": "In the Sambadrome, stand and sing. Sitting through your neighbours' parade is read as a verdict on it.", "warning": false },
+      { "advice": "Agree taxi fares or use an app. Do not accept rides offered on the street near bloco routes.", "warning": true }
+    ],
+    "budget": {
+      "dailyLowUsd": 70,
+      "dailyHighUsd": 300,
+      "note": "Blocos are free. Sambadrome seats run from about 40 US dollars in the far sectors to over 500 in a box; buying a costume to parade inside a school costs 250 to 900 and is open to visitors. Accommodation triples and books by November."
+    },
+    "bestTime": "The Special Group parades start around 21:00 and run past dawn; sector 9 is where locals sit and where you see the schools enter. For blocos, mornings are family-friendly and evenings are not. The Monday parade is generally stronger than the Sunday.",
+    "language": "Portuguese",
+    "phrases": [
+      { "text": "Bom dia", "pronunciation": "bong DEE-a", "meaning": "Good morning" },
+      { "text": "Tudo bem?", "pronunciation": "TOO-doo BENG", "meaning": "How are you? / all good?" },
+      { "text": "Onde é o bloco?", "pronunciation": "ON-jee eh oo BLO-koo", "meaning": "Where is the street party?" },
+      { "text": "Com licença", "pronunciation": "kong lee-SEN-sa", "meaning": "Excuse me, may I pass" },
+      { "text": "Uma água, por favor", "pronunciation": "OO-ma AH-gwa por fa-VOR", "meaning": "A water, please" },
+      { "text": "Não, obrigado", "pronunciation": "nowng o-bree-GA-doo", "meaning": "No, thank you (said by a man)" },
+      { "text": "Que legal!", "pronunciation": "keh leh-GOW", "meaning": "How great!" },
+      { "text": "Quanto custa?", "pronunciation": "KWAN-too KOOS-ta", "meaning": "How much is it?" }
+    ]
+  },
+  {
+    "id": "dia-de-muertos",
+    "name": "Día de Muertos",
+    "city": "Oaxaca",
+    "country": "Mexico",
+    "continent": "americas",
+    "kind": "remembrance",
+    "months": [10, 11],
+    "timing": "Fixed dates: 31 October through 2 November, with children remembered on the first and adults on the second.",
+    "durationDays": 3,
+    "crowd": "busy",
+    "tagline": "Not a day of mourning — a night the dead are expected home",
+    "summary": "Families build altars for their dead, lay a path of marigolds to guide them, and then sit in the cemetery all night with food, music and candles. Oaxaca holds the version that has changed least, in village graveyards a short ride from the city.",
+    "history": "The holiday braids a Mesoamerican relationship with the dead — who were understood as present rather than departed — onto the Catholic calendar of All Saints and All Souls, which Spanish missionaries moved to coincide with existing observances. The skeleton figure La Catrina, now the festival's emblem, is a 1910 print by José Guadalupe Posada satirising Mexicans who denied their indigenous heritage.",
+    "traditions": [
+      "The ofrenda, a tiered home altar carrying photographs, water, salt, bread and the dead person's favourite food",
+      "Cempasúchil, marigolds whose scent and colour are said to guide the dead, scattered in a path to the door",
+      "Pan de muerto, a sweet bread marked with bones, baked only for these days",
+      "All-night vigils in the village cemeteries of Xoxocotlán and Atzompa, lit entirely by candles",
+      "Comparsas, masked street processions with brass bands that move between neighbourhoods after dark"
+    ],
+    "dress": "Ordinary clothes with a warm layer for the night; Oaxaca sits at 1,550 metres and cemeteries get cold by two in the morning. Face paint is widely worn now, including by locals, but keep it respectful rather than gory. Comfortable shoes for uneven cemetery ground.",
+    "etiquette": [
+      { "advice": "Ask before photographing a family at a grave, and accept refusal without argument. They are visiting a relative, not staging a scene.", "warning": true },
+      { "advice": "If offered food or mezcal at a graveside, accept a little. Refusing outright turns down an act of hospitality that is part of the ritual.", "warning": false },
+      { "advice": "Do not walk on or over graves, and never move anything on an altar.", "warning": true },
+      { "advice": "Buy from the flower and bread markets rather than photographing them empty-handed; these are the vendors' biggest days of the year.", "warning": false }
+    ],
+    "budget": {
+      "dailyLowUsd": 55,
+      "dailyHighUsd": 160,
+      "note": "Almost everything is free to witness. Oaxaca hotel rates double for the three days and book by August. A shared taxi to the village cemeteries costs a few dollars; guided night tours run 30 to 60."
+    },
+    "bestTime": "The night of 1 to 2 November in Xoxocotlán cemetery, from about 22:00 onward, is the heart of it. Visit the Abastos market on 31 October to see the flowers and bread being bought in quantity — that is when the city itself feels most like the festival.",
+    "language": "Spanish",
+    "phrases": [
+      { "text": "Buenas noches", "pronunciation": "BWEH-nas NO-ches", "meaning": "Good evening" },
+      { "text": "¿Puedo tomar una foto?", "pronunciation": "PWEH-do to-MAR OO-na FO-to", "meaning": "May I take a photo?" },
+      { "text": "Mi más sentido pésame", "pronunciation": "mee mas sen-TEE-do PEH-sa-meh", "meaning": "My sincere condolences" },
+      { "text": "¿Cómo se llamaba?", "pronunciation": "KO-mo seh ya-MA-ba", "meaning": "What was their name?" },
+      { "text": "Gracias por compartir", "pronunciation": "GRA-see-as por kom-par-TEER", "meaning": "Thank you for sharing" },
+      { "text": "Está muy rico", "pronunciation": "es-TA mwee REE-ko", "meaning": "It is delicious" },
+      { "text": "¿Dónde está el panteón?", "pronunciation": "DON-deh es-TA el pan-teh-ON", "meaning": "Where is the cemetery?" },
+      { "text": "Con permiso", "pronunciation": "kon per-MEE-so", "meaning": "Excuse me (passing through)" }
+    ]
+  },
+  {
+    "id": "mardi-gras",
+    "name": "Mardi Gras",
+    "city": "New Orleans",
+    "country": "United States",
+    "continent": "americas",
+    "kind": "carnival",
+    "months": [2, 3],
+    "timing": "The season opens on 6 January and ends at midnight on Fat Tuesday, the day before Ash Wednesday.",
+    "durationDays": 12,
+    "crowd": "immense",
+    "tagline": "Members-only parade societies, throwing beads to a city that owns the street",
+    "summary": "Private clubs called krewes spend the year building floats and then give them away in public: two weeks of parades along St Charles Avenue, each with its own traditions, throws and marching bands, ending in a single day when the whole city is in costume.",
+    "history": "French colonists marked the day from the 1700s; the parading krewes began in 1857 with Comus, and the structure they invented — a secret society with a king, a ball and a themed parade — has been copied ever since. Zulu, founded in 1909 by Black New Orleanians, parodied the white krewes' pageantry and is now among the most anticipated parades of all.",
+    "traditions": [
+      "Throws — beads, cups and hand-decorated doubloons — flung from floats to anyone who calls for them",
+      "Zulu's hand-painted coconuts, the most sought-after throw in the city, handed down rather than thrown",
+      "King cake, eaten through the season, with a small plastic baby baked inside that obliges the finder to buy the next one",
+      "Mardi Gras Indians, Black masking tribes in enormous hand-sewn feather suits, meeting in the back streets",
+      "The Skull and Bone Gang, waking Tremé before dawn on Fat Tuesday with a memento mori"
+    ],
+    "dress": "Costume on Fat Tuesday itself, where plain clothes are the conspicuous choice. Purple, green and gold for the parades. Layers, because February swings between ten and twenty-five degrees, and shoes you can stand in for five hours.",
+    "etiquette": [
+      { "advice": "Do not pick up a throw that has landed under someone's foot. Put your hands up and call instead; that is the whole game.", "warning": false },
+      { "advice": "Never touch a Mardi Gras Indian's suit. Each is sewn by hand over a year and is sacred to the person wearing it.", "warning": true },
+      { "advice": "The topless-for-beads business is a Bourbon Street tourist invention. On the family parade routes it will get you arrested.", "warning": true },
+      { "advice": "Ladders on the route must be set back from the kerb and are for children. Do not stand in front of one.", "warning": false }
+    ],
+    "budget": {
+      "dailyLowUsd": 90,
+      "dailyHighUsd": 280,
+      "note": "Every parade is free. Hotels quadruple and require multi-night minimums booked a year out; staying Uptown or in Mid-City near the route is cheaper and more comfortable than the French Quarter. Krewe balls are invitation-only."
+    },
+    "bestTime": "The final weekend through Fat Tuesday holds the largest parades — Endymion, Bacchus, Zulu and Rex. Watch from Uptown along St Charles rather than the Quarter: families, better sightlines and more throws. Fat Tuesday morning in Bywater is where the costuming is most inventive.",
+    "language": "English, with Louisiana French terms",
+    "phrases": [
+      { "text": "Throw me something, mister!", "pronunciation": "throw me SUM-thin MIS-ter", "meaning": "The traditional call to a float rider" },
+      { "text": "Laissez les bons temps rouler", "pronunciation": "LESS-ay lay bon ton ROO-lay", "meaning": "Let the good times roll" },
+      { "text": "Krewe", "pronunciation": "crew", "meaning": "A parading society" },
+      { "text": "Throws", "pronunciation": "throwz", "meaning": "The items given out from floats" },
+      { "text": "Neutral ground", "pronunciation": "NEW-tral ground", "meaning": "The median strip — the local side of the parade route" },
+      { "text": "Where y'at?", "pronunciation": "where YAT", "meaning": "How are you? (local greeting)" },
+      { "text": "Making groceries", "pronunciation": "makin GRO-sries", "meaning": "Doing the food shopping" },
+      { "text": "Second line", "pronunciation": "SEK-und line", "meaning": "The dancing crowd that follows a brass band" }
+    ]
+  },
+  {
+    "id": "inti-raymi",
+    "name": "Inti Raymi",
+    "city": "Cusco",
+    "country": "Peru",
+    "continent": "americas",
+    "kind": "harvest",
+    "months": [6],
+    "timing": "Fixed on 24 June, at the southern winter solstice, when the sun is furthest away and has to be called back.",
+    "durationDays": 1,
+    "crowd": "busy",
+    "tagline": "The Inca festival of the sun, staged where it was banned for four centuries",
+    "summary": "A cast of several hundred performs the Inca new-year rite in Quechua across three sites in one day, ending at the stone fortress of Sacsayhuamán above Cusco. It is a reconstruction rather than an unbroken tradition, and the city treats it as a serious act of cultural recovery.",
+    "history": "The original Inti Raymi was the Inca empire's most important ceremony, held at the solstice and lasting nine days. The Spanish banned it in 1572 as idolatry. What is performed today was written in 1944 by the Cusco intellectual Faustino Espinoza Navarro, drawing on the chronicles of Garcilaso de la Vega, and it is now the second-largest festival in South America.",
+    "traditions": [
+      "The opening invocation at the Qorikancha, the Inca sun temple beneath a colonial church",
+      "The procession to the Plaza de Armas, where the Sapa Inca addresses the city",
+      "The main ceremony at Sacsayhuamán, with several hundred costumed performers, in Quechua throughout",
+      "The symbolic offering and the reading of omens, performed on the great terraces",
+      "Weeks of neighbourhood dances and parades across Cusco through June leading up to the day"
+    ],
+    "dress": "Layers for a mountain winter day: strong sun at 3,400 metres and near-freezing shade. A wide-brimmed hat, high-factor sunscreen and lip balm are genuinely necessary — the UV at that altitude burns faster than most visitors expect. Sturdy shoes for uneven ground.",
+    "etiquette": [
+      { "advice": "Give yourself two full days in Cusco before the festival to acclimatise. Altitude sickness ruins more trips here than anything else.", "warning": true },
+      { "advice": "If you photograph someone in traditional dress in the plaza, they may expect a small payment. Ask first and agree it.", "warning": false },
+      { "advice": "Do not climb on the stonework at Sacsayhuamán. It is a protected site and guards will remove you.", "warning": true },
+      { "advice": "Learn a word or two of Quechua rather than only Spanish. In Cusco it is heard as respect, not novelty.", "warning": false }
+    ],
+    "budget": {
+      "dailyLowUsd": 50,
+      "dailyHighUsd": 180,
+      "note": "The Qorikancha and plaza scenes are free. Seating on the terraces at Sacsayhuamán is ticketed at roughly 70 to 200 US dollars and sells out; the surrounding hillsides are free but need you in place by early morning."
+    },
+    "bestTime": "The day runs from about 09:00 at the Qorikancha to 15:00 at Sacsayhuamán. If you are not buying a seat, walk up to the hillside above the fortress by 09:00 to claim a place. The June parades in the plaza during the preceding fortnight are free and far less crowded.",
+    "language": "Spanish and Quechua",
+    "phrases": [
+      { "text": "Allillanchu", "pronunciation": "ah-yee-YAN-choo", "meaning": "Hello, how are you? (Quechua)" },
+      { "text": "Sulpayki", "pronunciation": "sool-PIE-kee", "meaning": "Thank you (Quechua)" },
+      { "text": "Inti", "pronunciation": "IN-tee", "meaning": "Sun" },
+      { "text": "Buenos días", "pronunciation": "BWEH-nos DEE-as", "meaning": "Good morning" },
+      { "text": "¿Cuánto cuesta?", "pronunciation": "KWAN-to KWES-ta", "meaning": "How much is it?" },
+      { "text": "Tengo soroche", "pronunciation": "TEN-go so-RO-cheh", "meaning": "I have altitude sickness" },
+      { "text": "Mate de coca, por favor", "pronunciation": "MA-teh deh KO-ka por fa-VOR", "meaning": "Coca tea, please" },
+      { "text": "¿Me permite una foto?", "pronunciation": "meh per-MEE-teh OO-na FO-to", "meaning": "Would you allow me a photo?" }
+    ]
+  },
+  {
+    "id": "carnaval-quebec",
+    "name": "Carnaval de Québec",
+    "city": "Québec City",
+    "country": "Canada",
+    "continent": "americas",
+    "kind": "carnival",
+    "months": [1, 2],
+    "timing": "Seventeen days spanning late January and early February, in the coldest part of the Canadian winter.",
+    "durationDays": 17,
+    "crowd": "busy",
+    "tagline": "A carnival that refuses to wait for spring",
+    "summary": "The largest winter carnival in the world takes the walled city of Québec at minus twenty and fills it with ice sculpture, night parades, snow baths and a canoe race across a half-frozen river. Its mascot, a seven-foot snowman in a red toque, is treated with total seriousness.",
+    "history": "Québec held winter carnivals sporadically from 1894, and in 1955 the city revived it permanently as a way of putting money into the dead economic weeks after Christmas. Bonhomme Carnaval was invented that year as its emblem and has since become a genuine civic figure, handed the keys to the city each year by the mayor.",
+    "traditions": [
+      "Bonhomme's ice palace, rebuilt each year from thousands of blocks of ice",
+      "The night parades, with illuminated floats moving through snowbanks in the outer boroughs",
+      "The ice canoe race, crews pushing and paddling across the ice floes of the Saint Lawrence",
+      "Caribou, a hot fortified drink carried in a hollow plastic cane sold at the gates",
+      "The snow bath, in which volunteers in swimsuits roll in the snow for charity"
+    ],
+    "dress": "Genuine winter kit or you will last an hour. A parka rated to minus thirty, insulated boots, thermal base layers, a hat that covers the ears, and mittens rather than gloves. The traditional ceinture fléchée, a woven sash, is worn over the coat and sold everywhere.",
+    "etiquette": [
+      { "advice": "Learn to recognise frostbite on the face and check your companions. Minus twenty-five with wind is genuinely dangerous.", "warning": true },
+      { "advice": "Open with bonjour in French. Québec City is far less bilingual than Montréal and the effort is noticed.", "warning": false },
+      { "advice": "Buy the effigy badge that acts as your festival pass and wear it visibly; most sites check for it.", "warning": false },
+      { "advice": "Do not drink caribou to stay warm. Alcohol accelerates heat loss in exactly these conditions.", "warning": true }
+    ],
+    "budget": {
+      "dailyLowUsd": 85,
+      "dailyHighUsd": 210,
+      "note": "The effigy pass costs around 20 US dollars and covers most sites for the whole carnival. Winter clothing rental is available in the city if you do not own it. Accommodation inside the walls is dearer than Sainte-Foy, ten minutes by bus."
+    },
+    "bestTime": "The two Saturday night parades are the centrepiece. The ice canoe race is on the second Sunday, mid-morning, watched from the Old Port. Go to the ice palace after dark, when it is lit from within, and expect the crowd to thin after 21:00 as the temperature drops.",
+    "language": "French",
+    "phrases": [
+      { "text": "Bonjour", "pronunciation": "bon-ZHOOR", "meaning": "Hello" },
+      { "text": "Il fait frette", "pronunciation": "eel feh FRET", "meaning": "It is freezing (Québécois)" },
+      { "text": "Où est le palais de glace?", "pronunciation": "oo eh luh pa-LEH duh GLASS", "meaning": "Where is the ice palace?" },
+      { "text": "Un chocolat chaud, s'il vous plaît", "pronunciation": "un sho-ko-LA SHO seel voo PLEH", "meaning": "A hot chocolate, please" },
+      { "text": "C'est où, la parade?", "pronunciation": "seh OO la pa-RAD", "meaning": "Where is the parade?" },
+      { "text": "Merci beaucoup", "pronunciation": "mer-SEE bo-KOO", "meaning": "Thank you very much" },
+      { "text": "Bienvenue", "pronunciation": "byen-vuh-NOO", "meaning": "You're welcome (Québécois usage)" },
+      { "text": "Bonne soirée", "pronunciation": "bon swa-RAY", "meaning": "Have a good evening" }
+    ]
+  },
+  {
+    "id": "semana-santa-antigua",
+    "name": "Semana Santa",
+    "city": "Antigua",
+    "country": "Guatemala",
+    "continent": "americas",
+    "kind": "remembrance",
+    "months": [3, 4],
+    "timing": "Holy Week, ending on Easter Sunday, so late March or April depending on the year.",
+    "durationDays": 8,
+    "crowd": "busy",
+    "tagline": "Carpets of dyed sawdust, made overnight and destroyed by the procession they were made for",
+    "summary": "Families spend the night laying intricate carpets of dyed sawdust, flowers and fruit across the cobbled streets of a colonial town, knowing that a procession carrying a several-tonne wooden float will walk straight over them within hours. The making and the ruin are equally the point.",
+    "history": "Spanish friars introduced the Holy Week processions in the sixteenth century, and Antigua — then the colonial capital — built the brotherhoods that still organise them. The sawdust carpets, alfombras, fuse that Catholic practice with a Maya tradition of laying flowers and pine needles on a path to honour what passes over it. The city has kept the form largely intact through earthquakes that destroyed most of its churches.",
+    "traditions": [
+      "Alfombras, sawdust carpets laid overnight through stencils and destroyed within hours",
+      "Andas, floats weighing up to three and a half tonnes carried on the shoulders of eighty cucuruchos at a time",
+      "Cucuruchos, the purple-robed bearers, who buy the right to a forty-block turn under the float",
+      "The scent of copal incense and the slow funeral brass that precedes every procession",
+      "The Good Friday processions, which run from before dawn until past midnight"
+    ],
+    "dress": "Modest clothing that covers shoulders and knees, in a country where Holy Week is a religious observance first. Purple is worn by participants through the week and black on Good Friday. Comfortable shoes for cobblestones and a sun hat; Antigua is bright and sits at 1,500 metres.",
+    "etiquette": [
+      { "advice": "Never step on an alfombra. A family worked all night on it and only the procession may cross it.", "warning": true },
+      { "advice": "Do not walk between the float and the crowd, or cross a procession's path. Wait for it to pass; it may take twenty minutes.", "warning": true },
+      { "advice": "Dress and behave as you would in a church. This is a devotion, not a parade.", "warning": false },
+      { "advice": "Book accommodation four to six months ahead. The town of forty thousand takes in far more than that during the week.", "warning": false }
+    ],
+    "budget": {
+      "dailyLowUsd": 45,
+      "dailyHighUsd": 150,
+      "note": "Everything happens in the street and is free. Antigua's room rates triple for Holy Week and sell out early; nearby Ciudad Vieja or a base in Guatemala City is cheaper but adds an hour each way on congested roads."
+    },
+    "bestTime": "Good Friday is the heart of the week, beginning with the pre-dawn procession from La Merced. The carpets are laid between about 22:00 and 04:00 the night before — walking the streets then, watching families work by lamplight, is quieter and more memorable than the procession itself.",
+    "language": "Spanish",
+    "phrases": [
+      { "text": "Buenos días", "pronunciation": "BWEH-nos DEE-as", "meaning": "Good morning" },
+      { "text": "¿Puedo pasar?", "pronunciation": "PWEH-do pa-SAR", "meaning": "May I pass?" },
+      { "text": "Qué bonita la alfombra", "pronunciation": "keh bo-NEE-ta la al-FOM-bra", "meaning": "What a beautiful carpet" },
+      { "text": "¿A qué hora sale la procesión?", "pronunciation": "a keh OR-a SA-leh la pro-seh-SYON", "meaning": "What time does the procession leave?" },
+      { "text": "Con permiso", "pronunciation": "kon per-MEE-so", "meaning": "Excuse me" },
+      { "text": "Disculpe", "pronunciation": "dis-KOOL-peh", "meaning": "I'm sorry / pardon me" },
+      { "text": "¿Dónde está la iglesia?", "pronunciation": "DON-deh es-TA la ee-GLEH-sya", "meaning": "Where is the church?" },
+      { "text": "Muchas gracias", "pronunciation": "MOO-chas GRA-see-as", "meaning": "Thank you very much" }
+    ]
+  }
+]

@@ -1,0 +1,79 @@
+/* Styling for the bundled legal pages.
+   Loaded from the app bundle, never from the network, so these pages render
+   identically in airplane mode. Colours mirror the app's dark theme so the
+   WebView does not flash white when it opens. */
+
+:root {
+  color-scheme: dark;
+  --ink: #f4ecff;
+  --ink-soft: #b9adcb;
+  --gold: #e8b955;
+  --canvas: #150a1e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  background: var(--canvas);
+}
+
+body {
+  padding: 24px 20px 64px;
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-text-size-adjust: 100%;
+}
+
+h1 {
+  margin: 0 0 4px;
+  font-size: 28px;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  margin: 32px 0 8px;
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--gold);
+}
+
+p,
+li {
+  color: var(--ink-soft);
+}
+
+p {
+  margin: 0 0 12px;
+}
+
+.updated {
+  margin-bottom: 24px;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+ul {
+  margin: 0 0 12px;
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+.email {
+  color: var(--ink);
+  /* Not a mailto link: the pages are deliberately inert so a stray tap cannot
+     leave the app or open a browser. */
+  border-bottom: 1px solid rgba(232, 185, 85, 0.5);
+}
