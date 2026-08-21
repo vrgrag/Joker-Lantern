@@ -55,7 +55,12 @@ List<RouteBase> _sectionRoutes(AppSection section) => switch (section) {
     GoRoute(path: 'review', builder: (context, state) => const ReviewScreen()),
   ],
   AppSection.trips => [
-    GoRoute(path: 'new', builder: (context, state) => const NewTripScreen()),
+    GoRoute(
+      path: 'new',
+      builder: (context, state) => NewTripScreen(
+        festivalId: state.uri.queryParameters['festival'],
+      ),
+    ),
     GoRoute(
       path: ':id',
       builder: (context, state) => TripScreen(

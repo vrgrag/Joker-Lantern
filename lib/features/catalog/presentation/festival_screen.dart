@@ -12,6 +12,7 @@ import '../domain/festival.dart';
 import 'phrases_screen.dart';
 import 'widgets/festival_sections.dart';
 import 'widgets/month_strip.dart';
+import '../../trips/presentation/new_trip_screen.dart';
 
 /// Everything the app knows about one festival.
 ///
@@ -151,6 +152,14 @@ class _Header extends ConsumerWidget {
               ),
               Gap.hXs,
             ],
+            IconButton(
+              onPressed: () =>
+                  context.push(NewTripScreen.pathForFestival(festival.id)),
+              icon: const Icon(Icons.luggage_rounded),
+              tooltip: 'Plan a trip to this festival',
+              style: IconButton.styleFrom(foregroundColor: t.textSecondary),
+            ),
+            Gap.hXs,
             IconButton.filledTonal(
               onPressed: () =>
                   ref.read(saveControllerProvider).toggle(festival.id),
