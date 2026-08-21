@@ -83,6 +83,13 @@ dev_dependencies:
 
 # The following section is specific to Flutter packages.
 flutter:
+  # Firebase уже подтягивается через CocoaPods. Параллельная интеграция
+  # через Swift Package Manager вызывает «Redefinition of module 'Firebase'»
+  # при archive — Flutter 3.44+ добавляет SPM автоматически на любом билде,
+  # и остановить это можно только этим флагом в pubspec.
+  config:
+    enable-swift-package-manager: false
+
   uses-material-design: true
 
   assets:

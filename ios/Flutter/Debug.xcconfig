@@ -1,8 +1,2 @@
 #include? "Pods/Target Support Files/Pods-Runner/Pods-Runner.debug.xcconfig"
 #include "Generated.xcconfig"
-
-// Firebase уже подтягивается через CocoaPods; параллельная интеграция через
-// Swift Package Manager вызывает «Redefinition of module 'Firebase'» на
-// CodeMagic и в Xcode Archive. Флаг читается и Flutter tool, и Xcode, и
-// работает независимо от глобального `flutter config`.
-FLUTTER_DISABLE_SWIFT_PACKAGE_MANAGER=YES
