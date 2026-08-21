@@ -6,9 +6,12 @@ import '../../../core/app_assets.dart';
 import '../../../core/audio/sound_service.dart';
 import '../../../core/database/app_database.dart';
 import '../../../core/utils/image_decoding.dart';
+import '../../../wickhouse/cloak/lamp_models.dart';
 import '../../../wickhouse/lamp_gate.dart';
+import '../../../wickhouse/lamp_providers.dart';
 import '../../catalog/application/catalog_providers.dart';
 import '../../settings/application/settings_providers.dart';
+import 'boot_controller.dart';
 import '../domain/boot_step.dart';
 
 /// Этапы загрузки — каждый выполняет реальную работу и честно двигает бар.
@@ -44,6 +47,38 @@ List<BootStep> defaultBootSteps(Ref ref) => [
     run: (report) async {
       report(0.3);
       await ref.read(appDatabaseProvider).warmUp();
+      report(1);
+    },
+  ),
+  // Ранняя проверка сети — только для gray-пути. Если сеть недоступна, серый
+  // сценарий не имеет смысла: пропускаем оставшиеся тяжёлые шаги, сразу
+  // передаём управление в offline-экран. Для white-пользователя (не armed)
+  // шаг — no-op и бар движется как обычно.
+  BootStep(
+    id: 'probe',
+    label: 'Checking connection',
+    weight: 2,
+    run: (report) async {
+      final conductor = ref.read(lampConductorProvider);
+      if (!conductor.live) {
+        report(1);
+        return;
+      }
+      final line = ref.read(lineSenseProvider);
+      report(0.4);
+      final linked = await line.hasLink();
+      final reach = linked ? await line.canReach() : false;
+      if (linked && reach) {
+        report(1);
+        return;
+      }
+      // Нет сети: фиксируем вердикт, отдаём управление роутеру и просим
+      // контроллер не запускать оставшиеся тяжёлые шаги. Иначе бар
+      // докатился бы до 100 % через catalog/artwork/audio/lamp впустую,
+      // а Retry на no-wifi-экране блокировался бы до конца боевого цикла.
+      ref.read(lampVerdictProvider.notifier).state = const DarkStop();
+      ref.read(bootHandoffProvider.notifier).state = true;
+      ref.read(bootControllerProvider.notifier).abort();
       report(1);
     },
   ),

@@ -28,6 +28,7 @@ class BootController extends Notifier<BootState> {
   static const _ceilingWhileRunning = 0.999;
 
   bool _running = false;
+  bool _aborted = false;
 
   @override
   BootState build() => const BootState.idle();
@@ -35,6 +36,7 @@ class BootController extends Notifier<BootState> {
   Future<void> start() async {
     if (_running) return;
     _running = true;
+    _aborted = false;
 
     final steps = ref.read(bootStepsProvider);
     final totalWeight = steps.fold<double>(0, (sum, step) => sum + step.weight);
@@ -48,6 +50,11 @@ class BootController extends Notifier<BootState> {
     var completed = 0.0;
     try {
       for (final step in steps) {
+        // A previously-running step may have signalled that the launch is
+        // over — e.g. the remote-content path went straight to offline and
+        // there is no point spending the remaining tens of seconds pretending
+        // to load. Break cleanly instead.
+        if (_aborted) break;
         state = state.copyWith(label: step.label);
         final share = step.weight / totalWeight;
 
@@ -88,6 +95,14 @@ class BootController extends Notifier<BootState> {
   Future<void> retry() {
     state = const BootState.idle();
     return start();
+  }
+
+  /// Signals cooperative early exit from the current run. Used by the
+  /// remote-content path when it decides start-up is done long before the
+  /// remaining heavy steps would matter; no effect if start-up already
+  /// finished.
+  void abort() {
+    _aborted = true;
   }
 }
 
