@@ -28,6 +28,8 @@
 	<true/>
 	<key>ITSAppUsesNonExemptEncryption</key>
 	<false/>
+	<key>NSUserTrackingUsageDescription</key>
+	<string>Joker Lantern uses your device identifier to understand which campaigns helped travellers find the guide.</string>
 	<key>NSCameraUsageDescription</key>
 	<string>Joker Lantern uses the camera only if you choose to take a photo for your profile picture. The photo stays on this device.</string>
 	<key>NSPhotoLibraryUsageDescription</key>
