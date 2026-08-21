@@ -126,6 +126,10 @@ class FestivalCatalog {
       f.tagline,
       f.kind.label,
       f.continent.label,
+      f.summary,
+      ...f.traditions,
+      for (final e in f.etiquette) e.advice,
+      for (final p in f.phrases) '${p.text} ${p.pronunciation} ${p.meaning}',
     ].join(' '),
   );
 }
