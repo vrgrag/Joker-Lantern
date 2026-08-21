@@ -70,8 +70,8 @@ class ReminderService {
 
     await _plugin.zonedSchedule(
       id: _notificationId,
-      title: 'Time to review',
-      body: 'A few cards now keeps the festivals you read about from fading.',
+      title: _dailyTitle(),
+      body: _dailyBody(),
       scheduledDate: _nextOccurrence(time),
       notificationDetails: const NotificationDetails(
         android: AndroidNotificationDetails(
@@ -89,6 +89,36 @@ class ReminderService {
       androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
       matchDateTimeComponents: DateTimeComponents.time,
     );
+  }
+
+  static const _titles = [
+    'A lantern unlit is a story untold.',
+    'Rio, Venice, Diwali — five minutes keeps them close.',
+    'The carnival won\'t wait. Your cards are ready.',
+    'Pack your memory before you pack your bag.',
+    'Every great journey starts with knowing where you\'re going.',
+    'One review session. Countless festivals remembered.',
+    'The world is full of light. Keep up with it.',
+  ];
+
+  static const _bodies = [
+    'A short review now and the details stay with you long after you land.',
+    'Cards due today. A few minutes is all it takes.',
+    'Recall one fact easily and it comes back later — forget it and it returns in ten minutes.',
+    'Your next trip will be better for this. Five cards, five minutes.',
+    'Small sessions every day beat one long cram the night before.',
+    'The festival guide is only as useful as what you remember from it.',
+    'Ten new cards a day. Today\'s batch is waiting.',
+  ];
+
+  static String _dailyTitle() {
+    final index = DateTime.now().weekday % _titles.length;
+    return _titles[index];
+  }
+
+  static String _dailyBody() {
+    final index = (DateTime.now().day + DateTime.now().month) % _bodies.length;
+    return _bodies[index];
   }
 
   Future<void> cancel() async {
