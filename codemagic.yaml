@@ -1,0 +1,41 @@
+workflows:
+  ios-release:
+    name: iOS Release
+    max_build_duration: 60
+    instance_type: mac_mini_m2
+
+    environment:
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: com.jokerslantern.lanterngame
+      flutter: default
+      xcode: latest
+      cocoapods: default
+
+    scripts:
+      # CocoaPods и SPM конфликтуют при подключении Firebase через оба
+      # менеджера одновременно. Отключаем SPM на уровне проекта перед
+      # любым flutter pub get, иначе Flutter генерирует Package.swift
+      # и Xcode пытается собрать зависимости дважды.
+      - name: Disable Swift Package Manager
+        script: flutter config --no-enable-swift-package-manager
+
+      - name: Get Flutter packages
+        script: flutter pub get
+
+      - name: Pod install
+        script: cd ios && pod install
+
+      - name: Build IPA
+        script: |
+          flutter build ipa --release \
+            --export-options-plist=$CM_BUILD_DIR/ios/ExportOptions.plist
+
+    artifacts:
+      - build/ios/ipa/*.ipa
+      - /tmp/xcodebuild_logs/*.log
+
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: true
