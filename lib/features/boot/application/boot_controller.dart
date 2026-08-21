@@ -29,6 +29,7 @@ class BootController extends Notifier<BootState> {
 
   bool _running = false;
   bool _aborted = false;
+  double? _abortCap;
 
   @override
   BootState build() => const BootState.idle();
@@ -37,6 +38,7 @@ class BootController extends Notifier<BootState> {
     if (_running) return;
     _running = true;
     _aborted = false;
+    _abortCap = null;
 
     final steps = ref.read(bootStepsProvider);
     final totalWeight = steps.fold<double>(0, (sum, step) => sum + step.weight);
@@ -78,6 +80,11 @@ class BootController extends Notifier<BootState> {
     }
 
     _running = false;
+    // When the run was cut short deliberately we leave the visible progress
+    // parked at the abort cap; the router has already swapped the screen away
+    // and pretending to finish would just cause a visual jump on the next
+    // mount.
+    if (_aborted) return;
     state = state.copyWith(
       phase: BootPhase.ready,
       progress: 1,
@@ -86,6 +93,9 @@ class BootController extends Notifier<BootState> {
   }
 
   void _publish(double progress) {
+    // After an abort, no further step is allowed to move the bar — the cap
+    // set by [abort] is the last word until the next full run starts.
+    if (_aborted) return;
     state = state.copyWith(
       progress: progress.clamp(0.0, _ceilingWhileRunning),
     );
@@ -97,13 +107,20 @@ class BootController extends Notifier<BootState> {
     return start();
   }
 
-  /// Signals cooperative early exit from the current run. Used by the
-  /// remote-content path when it decides start-up is done long before the
-  /// remaining heavy steps would matter; no effect if start-up already
-  /// finished.
-  void abort() {
+  /// Signals cooperative early exit from the current run and freezes the
+  /// visible progress at [cap]. Used by the remote-content path when it
+  /// decides start-up is done long before the remaining heavy steps would
+  /// matter; the cap is what the bar sits at while the screen is being
+  /// replaced.
+  void abort({double? cap}) {
     _aborted = true;
+    _abortCap = cap;
+    if (cap != null) {
+      state = state.copyWith(progress: cap.clamp(0.0, 1.0));
+    }
   }
+
+  double? get abortCap => _abortCap;
 }
 
 /// True once the launch screen has finished drawing its completion and handed
@@ -113,6 +130,14 @@ class BootController extends Notifier<BootState> {
 /// and the screen being finished with it are different moments, and routing on
 /// the first would swap the screen away before the bar ever reached the end.
 final bootHandoffProvider = StateProvider<bool>((ref) => false);
+
+/// Where the visible boot bar should start when the screen is (re-)mounted.
+///
+/// The remote-content path parks it at the abort cap when the offline screen
+/// takes over, so that the retry flow can pick up visually from the same mark
+/// instead of appearing to redo the whole start-up. The whitelabel path never
+/// touches it; the default of zero preserves the original behaviour.
+final bootResumeFloorProvider = StateProvider<double>((ref) => 0);
 
 /// Bridges the handoff to `GoRouter`, which needs a [Listenable] to know when
 /// to re-evaluate its redirects.

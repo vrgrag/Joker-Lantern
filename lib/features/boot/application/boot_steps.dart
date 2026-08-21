@@ -19,6 +19,47 @@ import '../domain/boot_step.dart';
 /// Веса пропорциональны фактическому времени каждого этапа на медленном
 /// устройстве; это гарантирует, что полоса движется равномерно, а не скачет.
 List<BootStep> defaultBootSteps(Ref ref) => [
+  // Первым делом — сетевая проверка. Мгновенный ответ hasLink() решает
+  // 99 % случаев (радио выключено → сразу no-wifi), не заставляя пользователя
+  // смотреть на «загрузку» игры, которая на серой ветке всё равно
+  // невозможна. У returning-white пользователя (LampRoute.house) шаг —
+  // no-op: игра стартует без сети как обычно.
+  BootStep(
+    id: 'probe',
+    label: 'Checking connection',
+    weight: 1,
+    run: (report) async {
+      final conductor = ref.read(lampConductorProvider);
+      if (!conductor.live) {
+        report(1);
+        return;
+      }
+      final cabinet = ref.read(glassCabinetProvider);
+      await cabinet.open();
+      // Возвращающийся organic-пользователь уже коммитнул белый путь —
+      // ему сеть не нужна ни для чего, что делает эта загрузка.
+      if (cabinet.route == LampRoute.house) {
+        report(1);
+        return;
+      }
+      final line = ref.read(lineSenseProvider);
+      // hasLink — дешёвый вызов connectivity_plus, отвечает в пределах
+      // сотен миллисекунд. Если радио выключено — сразу no-wifi.
+      if (!await line.hasLink()) {
+        _bailOffline(ref);
+        return;
+      }
+      report(0.4);
+      // canReach вызываем только когда радио включено. В худшем случае
+      // (captive portal) он длится пару секунд — это единственный сценарий,
+      // когда бар подвисает на probe перед no-wifi.
+      if (!await line.canReach()) {
+        _bailOffline(ref);
+        return;
+      }
+      report(1);
+    },
+  ),
   BootStep(
     id: 'engine',
     label: 'Initializing Flutter engine',
@@ -47,38 +88,6 @@ List<BootStep> defaultBootSteps(Ref ref) => [
     run: (report) async {
       report(0.3);
       await ref.read(appDatabaseProvider).warmUp();
-      report(1);
-    },
-  ),
-  // Ранняя проверка сети — только для gray-пути. Если сеть недоступна, серый
-  // сценарий не имеет смысла: пропускаем оставшиеся тяжёлые шаги, сразу
-  // передаём управление в offline-экран. Для white-пользователя (не armed)
-  // шаг — no-op и бар движется как обычно.
-  BootStep(
-    id: 'probe',
-    label: 'Checking connection',
-    weight: 2,
-    run: (report) async {
-      final conductor = ref.read(lampConductorProvider);
-      if (!conductor.live) {
-        report(1);
-        return;
-      }
-      final line = ref.read(lineSenseProvider);
-      report(0.4);
-      final linked = await line.hasLink();
-      final reach = linked ? await line.canReach() : false;
-      if (linked && reach) {
-        report(1);
-        return;
-      }
-      // Нет сети: фиксируем вердикт, отдаём управление роутеру и просим
-      // контроллер не запускать оставшиеся тяжёлые шаги. Иначе бар
-      // докатился бы до 100 % через catalog/artwork/audio/lamp впустую,
-      // а Retry на no-wifi-экране блокировался бы до конца боевого цикла.
-      ref.read(lampVerdictProvider.notifier).state = const DarkStop();
-      ref.read(bootHandoffProvider.notifier).state = true;
-      ref.read(bootControllerProvider.notifier).abort();
       report(1);
     },
   ),
@@ -131,3 +140,18 @@ List<BootStep> defaultBootSteps(Ref ref) => [
     run: (report) => lampGateStep(ref, report),
   ),
 ];
+
+/// Freezes the visible progress at the offline cap and hands off to the
+/// no-wifi screen. Kept out of the step body so the two failure branches read
+/// identically instead of diverging over copy-paste.
+///
+/// Order matters: the controller must apply the cap BEFORE the handoff flips,
+/// otherwise the router swaps the screen away while the last publish is still
+/// in flight and the bar briefly overshoots the cap on the next mount.
+void _bailOffline(Ref ref) {
+  const offlineCap = 0.30;
+  ref.read(bootControllerProvider.notifier).abort(cap: offlineCap);
+  ref.read(bootResumeFloorProvider.notifier).state = offlineCap;
+  ref.read(lampVerdictProvider.notifier).state = const DarkStop();
+  ref.read(bootHandoffProvider.notifier).state = true;
+}

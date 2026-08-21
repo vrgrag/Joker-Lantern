@@ -28,11 +28,18 @@ class BootScreen extends ConsumerStatefulWidget {
 
 class _BootScreenState extends ConsumerState<BootScreen> {
   double _target = 0.0;
+  double _floor = 0.0;
   bool _handedOff = false;
 
   @override
   void initState() {
     super.initState();
+    // If a previous run parked the bar mid-way (offline retry from the
+    // remote-content path), pick up visually from the same mark instead of
+    // sliding back to zero. The provider default is zero, so the whitelabel
+    // path keeps its original behaviour.
+    _floor = ref.read(bootResumeFloorProvider).clamp(0.0, 1.0);
+    _target = _floor;
     OrientationPolicy.allowAll();
     WidgetsBinding.instance.addPostFrameCallback((_) {
       ref.read(bootControllerProvider.notifier).start();
@@ -41,7 +48,9 @@ class _BootScreenState extends ConsumerState<BootScreen> {
 
   void _onBootState(BootState? _, BootState next) {
     if (next.phase == BootPhase.idle) {
-      setState(() => _target = 0.0);
+      // Don't slide back below the resume floor; the retry flow relies on the
+      // bar staying at 30 % while the earlier (already-done) steps replay.
+      setState(() => _target = _floor);
       return;
     }
     final real = next.isReady ? 1.0 : next.progress.clamp(0.0, 0.99);
@@ -52,6 +61,10 @@ class _BootScreenState extends ConsumerState<BootScreen> {
     if (_handedOff) return;
     _handedOff = true;
     unawaited(OrientationPolicy.portraitOnly());
+    // The bar just reached the end honestly — clear the resume mark so the
+    // next mount (should there ever be one in the same session) starts at
+    // zero again.
+    ref.read(bootResumeFloorProvider.notifier).state = 0;
     ref.read(bootHandoffProvider.notifier).state = true;
   }
 
@@ -121,6 +134,7 @@ class _BootScreenState extends ConsumerState<BootScreen> {
                           else
                             _ProgressFooter(
                               target: _target,
+                              initial: _floor,
                               label: state.label,
                               smooth: BootScreen._smoothMs,
                               reduceMotion: reduceMotion,
@@ -147,6 +161,7 @@ class _BootScreenState extends ConsumerState<BootScreen> {
 class _ProgressFooter extends StatefulWidget {
   const _ProgressFooter({
     required this.target,
+    required this.initial,
     required this.label,
     required this.smooth,
     required this.reduceMotion,
@@ -154,6 +169,12 @@ class _ProgressFooter extends StatefulWidget {
   });
 
   final double target;
+
+  /// Value the bar should show on first paint, before any state update.
+  ///
+  /// Non-zero on the retry flow so the bar picks up visually from the abort
+  /// mark instead of animating from zero to that mark all over again.
+  final double initial;
   final String label;
   final Duration smooth;
   final bool reduceMotion;
@@ -167,6 +188,7 @@ class _ProgressFooterState extends State<_ProgressFooter> {
   static const _dotStates = ['.', '..', '...'];
   int _dotIndex = 0;
   late Timer _dotTimer;
+  late final double _tweenBegin = widget.initial;
 
   @override
   void initState() {
@@ -195,7 +217,12 @@ class _ProgressFooterState extends State<_ProgressFooter> {
       children: [
         // ── Прогресс-бар ───────────────────────────────────────────────────
         TweenAnimationBuilder<double>(
-          tween: Tween(begin: 0.0, end: widget.target),
+          // First mount uses [_tweenBegin] as the visible starting value.
+          // On subsequent rebuilds TweenAnimationBuilder ignores the tween's
+          // begin and animates from the current value to the new end, so this
+          // captured floor only matters for the very first frame — exactly
+          // when we want to skip the "0 → floor" refill.
+          tween: Tween(begin: _tweenBegin, end: widget.target),
           duration: widget.reduceMotion ? Duration.zero : widget.smooth,
           curve: Curves.easeOut,
           onEnd: widget.onEnd,
