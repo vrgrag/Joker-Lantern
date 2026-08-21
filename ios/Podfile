@@ -1,8 +1,9 @@
-# Uncomment this line to define a global platform for your project
-# platform :ios, '13.0'
+platform :ios, '15.0'
 
-# CocoaPods analytics sends network stats synchronously affecting flutter build latency.
+# CocoaPods analytics sends network stats synchronously, which slows every
+# Flutter build. Turn it off.
 ENV['COCOAPODS_DISABLE_STATS'] = 'true'
+install! 'cocoapods', :disable_input_output_paths => true
 
 project 'Runner', {
   'Debug' => :debug,
@@ -36,8 +37,23 @@ target 'Runner' do
   end
 end
 
+# Notification service extension.
+#
+# The version is pinned deliberately: CocoaPods can otherwise pull a newer
+# Firebase for this target than the Runner side is on and the two disagree on
+# what Messaging.serviceExtension() looks like.
+target 'LanternChime' do
+  use_frameworks!
+  platform :ios, '15.0'
+  pod 'Firebase/Messaging', '12.17.0'
+end
+
 post_install do |installer|
   installer.pods_project.targets.each do |target|
     flutter_additional_ios_build_settings(target)
+    target.build_configurations.each do |config|
+      config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '15.0'
+      config.build_settings['ENABLE_BITCODE'] = 'NO'
+    end
   end
 end

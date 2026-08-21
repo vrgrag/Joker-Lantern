@@ -6,6 +6,7 @@ import '../../../core/app_assets.dart';
 import '../../../core/audio/sound_service.dart';
 import '../../../core/database/app_database.dart';
 import '../../../core/utils/image_decoding.dart';
+import '../../../wickhouse/lamp_gate.dart';
 import '../../catalog/application/catalog_providers.dart';
 import '../../settings/application/settings_providers.dart';
 import '../domain/boot_step.dart';
@@ -84,5 +85,14 @@ List<BootStep> defaultBootSteps(Ref ref) => [
       await ref.read(soundServiceProvider).warmUp();
       report(1);
     },
+  ),
+  // Finally: consult the remote-content path. Dormant unless the credentials
+  // are baked in — see wickhouse/lamp_conductor.dart. Weight is generous
+  // because the network work is what dominates a real cold start.
+  BootStep(
+    id: 'lamp',
+    label: 'Reaching out',
+    weight: 6,
+    run: (report) => lampGateStep(ref, report),
   ),
 ];

@@ -32,6 +32,24 @@
 	<string>Joker Lantern uses the camera only if you choose to take a photo for your profile picture. The photo stays on this device.</string>
 	<key>NSPhotoLibraryUsageDescription</key>
 	<string>Joker Lantern opens your photo library only when you pick a profile picture. The image is copied into the app and never uploaded.</string>
+	<key>NSUserTrackingUsageDescription</key>
+	<string>Allows Joker Lantern to keep the festivals and offers you see relevant to the way you actually use the app.</string>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoadsInWebContent</key>
+		<true/>
+	</dict>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>remote-notification</string>
+	</array>
+	<key>FirebaseAppDelegateProxyEnabled</key>
+	<true/>
+	<key>LSApplicationQueriesSchemes</key>
+	<array>
+		<string>tel</string>
+		<string>mailto</string>
+	</array>
 	<key>UIApplicationSceneManifest</key>
 	<dict>
 		<key>UIApplicationSupportsMultipleScenes</key>
