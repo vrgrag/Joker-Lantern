@@ -8,6 +8,7 @@ import '../features/boot/application/boot_controller.dart';
 import '../features/boot/presentation/boot_screen.dart';
 import '../features/catalog/presentation/catalog_screen.dart';
 import '../features/catalog/presentation/festival_screen.dart';
+import '../features/catalog/presentation/phrases_screen.dart';
 import '../features/learn/presentation/learn_screen.dart';
 import '../features/learn/presentation/review_screen.dart';
 import '../features/legal/presentation/legal_screen.dart';
@@ -41,6 +42,13 @@ List<RouteBase> _sectionRoutes(AppSection section) => switch (section) {
       path: 'festival/:id',
       builder: (context, state) =>
           FestivalScreen(id: state.pathParameters['id']!),
+      routes: [
+        GoRoute(
+          path: 'phrases',
+          builder: (context, state) =>
+              PhrasesScreen(festivalId: state.pathParameters['id']!),
+        ),
+      ],
     ),
   ],
   AppSection.learn => [

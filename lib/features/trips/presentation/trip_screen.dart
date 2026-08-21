@@ -9,6 +9,7 @@ import '../../../core/theme/lantern_theme.dart';
 import '../../../core/widgets/gilded_panel.dart';
 import '../../../core/widgets/stage_background.dart';
 import '../../catalog/presentation/festival_screen.dart';
+import '../../catalog/presentation/phrases_screen.dart';
 import '../../catalog/presentation/widgets/month_strip.dart';
 import '../application/trips_providers.dart';
 import '../domain/trip_plan.dart';
@@ -182,7 +183,16 @@ class _Header extends ConsumerWidget {
               style: IconButton.styleFrom(foregroundColor: t.textSecondary),
             ),
             const Spacer(),
-            if (trip.festival != null)
+            if (trip.festival != null) ...[
+              if (trip.festival!.phrases.isNotEmpty)
+                IconButton(
+                  onPressed: () => context.push(
+                    PhrasesScreen.pathFor(trip.festival!.id),
+                  ),
+                  icon: const Icon(Icons.translate_rounded),
+                  tooltip: 'Phrase pocket',
+                  style: IconButton.styleFrom(foregroundColor: t.textSecondary),
+                ),
               IconButton(
                 onPressed: () =>
                     context.push(FestivalScreen.pathFor(trip.festival!.id)),
@@ -190,6 +200,7 @@ class _Header extends ConsumerWidget {
                 tooltip: 'Open the festival guide',
                 style: IconButton.styleFrom(foregroundColor: t.textSecondary),
               ),
+            ],
             IconButton(
               onPressed: () => _confirmDelete(context, ref),
               icon: const Icon(Icons.delete_outline_rounded),

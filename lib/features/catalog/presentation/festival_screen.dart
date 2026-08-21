@@ -9,6 +9,7 @@ import '../../../core/widgets/gilded_panel.dart';
 import '../../../core/widgets/stage_background.dart';
 import '../application/catalog_providers.dart';
 import '../domain/festival.dart';
+import 'phrases_screen.dart';
 import 'widgets/festival_sections.dart';
 import 'widgets/month_strip.dart';
 
@@ -140,6 +141,16 @@ class _Header extends ConsumerWidget {
               style: IconButton.styleFrom(foregroundColor: t.textSecondary),
             ),
             const Spacer(),
+            if (festival.phrases.isNotEmpty) ...[
+              IconButton(
+                onPressed: () =>
+                    context.push(PhrasesScreen.pathFor(festival.id)),
+                icon: const Icon(Icons.translate_rounded),
+                tooltip: 'Phrase pocket',
+                style: IconButton.styleFrom(foregroundColor: t.textSecondary),
+              ),
+              Gap.hXs,
+            ],
             IconButton.filledTonal(
               onPressed: () =>
                   ref.read(saveControllerProvider).toggle(festival.id),
