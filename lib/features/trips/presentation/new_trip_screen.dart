@@ -20,9 +20,15 @@ import 'trip_screen.dart';
 /// already in the festival's page, so asking the user to type it again would
 /// be busywork.
 class NewTripScreen extends ConsumerStatefulWidget {
-  const NewTripScreen({super.key});
+  const NewTripScreen({super.key, this.festivalId});
+
+  /// When provided the festival is pre-selected so the user only needs to
+  /// pick a date. Passed as a query parameter: [pathForFestival].
+  final String? festivalId;
 
   static const path = '/trips/new';
+
+  static String pathForFestival(String id) => '/trips/new?festival=$id';
 
   @override
   ConsumerState<NewTripScreen> createState() => _NewTripScreenState();
@@ -33,6 +39,15 @@ class _NewTripScreenState extends ConsumerState<NewTripScreen> {
   DateTime? _startDate;
   int _nights = 3;
   bool _saving = false;
+
+  @override
+  void initState() {
+    super.initState();
+    final id = widget.festivalId;
+    if (id != null) {
+      _festival = ref.read(festivalByIdProvider(id));
+    }
+  }
 
   bool get _canSave => _festival != null && _startDate != null && !_saving;
 
