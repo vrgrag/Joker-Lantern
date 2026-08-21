@@ -15,7 +15,7 @@ abstract final class LampSettings {
 
   // ── Timings (project-unique; see anti-fingerprint survey) ─────────────────
   static const int inviteSnoozeSeconds = 273600; // 3d 4h
-  static const int organicRecheckSeconds = 11;
+  static const int organicRecheckSeconds = 7;
   static const int settingsPostTimeoutSeconds = 21;
   static const int signalWaitSeconds = 7;
   static const int deepLinkWaitSeconds = 6;

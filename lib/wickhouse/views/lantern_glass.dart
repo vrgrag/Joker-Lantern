@@ -134,7 +134,7 @@ class _LanternGlassState extends State<LanternGlass>
     setState(() {});
     _nudgeReflow();
     _metricsSettle?.cancel();
-    _metricsSettle = Timer(const Duration(milliseconds: 340), () {
+    _metricsSettle = Timer(const Duration(milliseconds: 390), () {
       if (!mounted) return;
       _dressViewport();
       _pinScale();
@@ -287,7 +287,8 @@ class _LanternGlassState extends State<LanternGlass>
     +'--safe-top:0px!important;--safe-bottom:0px!important;'
     +'--safe-left:0px!important;--safe-right:0px!important;}'
     +'.app-header,.js-safe-top,.has-safe-top{padding-top:0!important;margin-top:0!important;}'
-    +'html,body{overscroll-behavior:none!important;overscroll-behavior-y:none!important;}'
+    +'html,body{overscroll-behavior:none!important;overscroll-behavior-y:none!important;'
+    +'touch-action:pan-y!important;}'
     +'input,textarea,select{font-size:max(16px,1em)!important;}';
   function keyboardUp(){
     return !!(w.visualViewport && w.visualViewport.height < w.innerHeight*0.75);
