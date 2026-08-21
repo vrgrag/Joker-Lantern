@@ -13,18 +13,31 @@ workflows:
       cocoapods: default
 
     scripts:
-      # CocoaPods и SPM конфликтуют при подключении Firebase через оба
-      # менеджера одновременно. Отключаем SPM на уровне проекта перед
-      # любым flutter pub get, иначе Flutter генерирует Package.swift
-      # и Xcode пытается собрать зависимости дважды.
+      # Firebase поставляется через CocoaPods; если Flutter параллельно
+      # включает Swift Package Manager, Xcode получает Firebase дважды —
+      # module.modulemap переопределяется и билд падает с "Redefinition
+      # of module 'Firebase'". Отключаем SPM ДО любого pub get.
       - name: Disable Swift Package Manager
-        script: flutter config --no-enable-swift-package-manager
+        script: |
+          flutter config --no-enable-swift-package-manager
 
       - name: Get Flutter packages
         script: flutter pub get
 
+      # На всякий случай — вычищаем всё, что могло проскочить как
+      # SPM-артефакт от Flutter или предыдущих сборок.
+      - name: Purge any leftover SPM artifacts
+        script: |
+          rm -rf ios/Flutter/ephemeral/Packages
+          rm -rf ios/.symlinks/plugins/*/ios/*/Package.swift 2>/dev/null || true
+          rm -rf build/ios/SourcePackages 2>/dev/null || true
+          find ios -name "Package.swift" -delete 2>/dev/null || true
+
       - name: Pod install
-        script: cd ios && pod install
+        script: |
+          cd ios
+          pod deintegrate || true
+          pod install --repo-update
 
       - name: Build IPA
         script: |
